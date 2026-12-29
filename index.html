@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="sanctuary_night" data-design-system="fluent" data-contrast="high">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <script>
+    (function () {
+      try {
+        var r = document.documentElement;
+        var lang = localStorage.getItem('raff_site_lang_v1');
+        if (lang === 'ar' || lang === 'en') {
+          r.lang = lang;
+          r.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        }
+        var theme = localStorage.getItem('raff_site_theme_v1') || 'sanctuary_night';
+        var sys = localStorage.getItem('raff_site_system_v1') || 'fluent';
+        var contrast = localStorage.getItem('raff_site_contrast_v2') || 'high';
+        r.setAttribute('data-theme', theme);
+        r.setAttribute('data-design-system', sys);
+        r.setAttribute('data-contrast', contrast);
+        var m = document.querySelector('meta[name="color-scheme"]');
+        if (m) m.content = theme === 'sanctuary_light' ? 'light' : 'dark';
+      } catch (e) {}
+    })();
+  </script>
+  <title>RAFF / Maktaba — Offline-First Bilingual Smart Library, Reader &amp; AI Study Sanctuary</title>
+  <meta name="description" content="Native Windows desktop smart library organizer, PDF/EPUB reader with 50/50 parallel AI translation, 60 FPS Obsidian-style knowledge graph, roadmap trees, and offline llama-server GGUF studio built with Tauri v2, Rust, React 19, and SQLite FTS5." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RAFF / Maktaba — Offline-First Bilingual Smart Library &amp; AI Study Sanctuary" />
+  <meta property="og:description" content="13.2 MiB native Tauri v2 + Rust desktop library organizer, 50/50 parallel AI reader, 60 FPS knowledge graph, and FSRS v5 vocabulary studio." />
+  <meta property="og:image" content="https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.png" />
+  <meta property="og:url" content="https://mohamedredaaa.github.io/raff-maktaba/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preload" as="image" type="image/webp" href="screenshots/01-hero-home-sanctuary.webp" imagesrcset="screenshots/01-hero-home-sanctuary-800w.webp 800w, screenshots/01-hero-home-sanctuary.webp 1600w" imagesizes="(max-width: 1060px) 94vw, 56vw" fetchpriority="high" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap" /></noscript>
+  <link rel="stylesheet" href="assets/showcase.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="RAFF / Maktaba Home">
+        <span class="brand-mark" data-i18n="brandMark">R</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">RAFF / Maktaba</span>
+          <span class="brand-ver">v1.0.0</span>
+        </span>
+      </a>
+
+      <nav class="top-nav" aria-label="Primary sections">
+        <a href="#top" data-i18n="navTour">Tour</a>
+        <a href="#reader-ai" data-i18n="navReader">Reader &amp; AI</a>
+        <a href="#knowledge" data-i18n="navKnowledge">Knowledge</a>
+        <a href="#architecture" data-i18n="navArch">Architecture</a>
+        <a href="#install" data-i18n="navInstall">Install</a>
+      </nav>
+
+      <div class="top-controls" role="group" aria-label="Live theme and language controls">
+        <select id="design-system-select" class="ctrl-select" aria-label="Design System">
+          <option value="fluent">Fluent 2</option>
+          <option value="readwise">Readwise Paper</option>
+          <option value="carbon">IBM Carbon v11</option>
+          <option value="primer">GitHub Primer</option>
+        </select>
+
+        <button id="theme-toggle-btn" type="button" class="ctrl-btn" aria-pressed="false" title="Toggle Dark / Light Mode">
+          <svg data-icon-moon width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg data-icon-sun width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <span data-theme-label>Dark</span>
+        </button>
+
+        <button id="contrast-toggle-btn" type="button" class="ctrl-btn" aria-pressed="true" title="Toggle WCAG AAA High Contrast">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18Z" fill="currentColor"/></svg>
+          <span data-i18n="contrastLabel">AAA</span>
+        </button>
+
+        <button id="lang-toggle-btn" type="button" class="ctrl-btn" title="Switch Arabic RTL / English LTR">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+          <span data-i18n="langToggle">عربي</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- FIRST VIEWPORT: Asymmetric Editorial Thesis + Interactive App Specimen -->
+    <section id="top" class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title" data-i18n="heroTitle">Your offline reading sanctuary for 1,000+ books.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            A compact 13.2 MiB native desktop library organizer, PDF/EPUB reader with 50/50 parallel AI translation, 60 FPS Obsidian-style knowledge graph, and FSRS v5 vocabulary studio — built with Tauri v2, Rust, React 19, and SQLite FTS5.
+          </p>
+
+          <div class="hero-actions">
+            <a id="primary-download-cta" class="btn btn-primary" href="https://github.com/Mohamedredaaa/raff-maktaba/releases/latest" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+              <span data-i18n="ctaDownload">Download for Windows</span>
+              <bdi dir="ltr" class="btn-meta">v1.0.0 · 13.2 MiB</bdi>
+            </a>
+            <a class="btn btn-secondary" href="#reader-ai">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              <span data-i18n="ctaSource">Explore Feature Tour</span>
+            </a>
+          </div>
+
+          <dl class="spec-ledger" aria-label="Technical specifications">
+            <div class="spec-row">
+              <dt class="spec-val" data-i18n="specEngineVal">Tauri v2 · Rust 2021</dt>
+              <dd class="spec-key" style="margin:0" data-i18n="specEngineKey">Native core &amp; HTTP Range streaming</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-val" data-i18n="specSearchVal">SQLite WAL + FTS5</dt>
+              <dd class="spec-key" style="margin:0" data-i18n="specSearchKey">Arabic &amp; English full-text concordance</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-val tabular" data-i18n="specTestsVal">282 Passing Tests</dt>
+              <dd class="spec-key" style="margin:0"><bdi dir="ltr" data-i18n="specTestsKey">88 Rust · 174 Vitest · 20 E2E</bdi></dd>
+            </div>
+            <div class="spec-row">
+              <dt class="spec-val tabular" data-i18n="specSizeVal">13.2 MiB Installer</dt>
+              <dd class="spec-key" style="margin:0" data-i18n="specSizeKey">0 bundled AI weights · external llama-server</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="app-stage" id="hero-stage">
+          <div class="window-shell">
+            <div class="window-chrome">
+              <div class="window-title">
+                <span class="window-dot" aria-hidden="true"></span>
+                <span id="hero-window-title">RAFF / Maktaba — Home Reading Sanctuary</span>
+              </div>
+              <button id="hero-zoom-btn" type="button" class="window-zoom-btn">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>
+                <span data-i18n="zoomBtn">Inspect</span>
+              </button>
+            </div>
+            <div id="hero-stage-viewport" class="window-viewport">
+              <img
+                id="hero-stage-img"
+                src="screenshots/01-hero-home-sanctuary.webp"
+                srcset="screenshots/01-hero-home-sanctuary-800w.webp 800w, screenshots/01-hero-home-sanctuary.webp 1600w"
+                sizes="(max-width: 1060px) 94vw, 56vw"
+                alt="RAFF / Maktaba Home Reading Sanctuary in Fluent 2 Dark Mode showing Continue Reading and Favorite Books"
+                width="1600"
+                height="1000"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <div class="stage-caption">
+              <span id="hero-stage-caption">Forgiving fuzzy search, Continue Reading focus card, and Favorite Books shelf in Fluent 2 Dark Mode.</span>
+              <span id="hero-stage-tag" class="stage-caption-tag">HOME SANCTUARY</span>
+            </div>
+          </div>
+
+          <div class="stage-tabs" role="tablist" aria-label="Application screens">
+            <button type="button" role="tab" aria-selected="true" class="stage-tab" data-i18n="tabHome">Home Sanctuary</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabReader">50/50 Reader</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabGraph">Knowledge Graph</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabRoadmap">Learning Trees</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabLocalAi">Offline AI</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabOpds">Open Books / OPDS</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 1: Distraction-Free Reader + On-Demand Offline AI -->
+    <section id="reader-ai" class="band band-shelf">
+      <div class="wrap">
+        <div class="band-header">
+          <h2 class="band-title" data-i18n="bandReaderTitle">Distraction-free reading paired with hybrid offline &amp; cloud AI</h2>
+          <p class="band-desc" data-i18n="bandReaderDesc">
+            Open 50+ MB PDFs instantaneously via Tauri scoped asset:// HTTP Range streaming, study side-by-side with line-aligned translations cached in SQLite, and run open-weight GGUF models completely offline without bloating the app.
+          </p>
+        </div>
+
+        <div class="feature-split">
+          <figure class="shot-frame">
+            <button type="button" class="shot-trigger" data-open-lightbox="reader" aria-label="Inspect Integrated Reader with 50/50 Parallel Translation">
+              <img
+                src="screenshots/04-reader-parallel-translation.webp"
+                alt="Integrated Reader displaying English book text with underlined vocabulary alongside 50/50 Arabic parallel translation"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+            <figcaption class="shot-caption">
+              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span class="mono">Hy-MT3 · SQLite page_translations</span>
+            </figcaption>
+          </figure>
+
+          <div class="editorial-detail">
+            <h3 data-i18n="readerHeading">50/50 Parallel Line-by-Line Translation &amp; Vocabulary Vault</h3>
+            <p data-i18n="readerBody">
+              Built for deep technical reading in English and Arabic. Broken PDF line wraps are reflowed cleanly, technical terms stay shielded, and active Learning words from your FSRS v5 dictionary are subtly underlined inline as you read.
+            </p>
+            <ul class="detail-list">
+              <li>
+                <strong data-i18n="readerPt1Title">Persistent SQLite Cache</strong>
+                <span class="mono-pill" data-i18n="readerPt1Val">page_translations + SHA hash check</span>
+              </li>
+              <li>
+                <strong data-i18n="readerPt2Title">Multi-Provider Gateway</strong>
+                <span data-i18n="readerPt2Val">llama-server · Gemini 4 · OpenRouter · Ollama</span>
+              </li>
+              <li>
+                <strong data-i18n="readerPt3Title">One-Click Study Export</strong>
+                <span data-i18n="readerPt3Val">Obsidian .md · PDF Burn-In · Anki .tsv</span>
+              </li>
+              <li>
+                <strong data-i18n="readerPt4Title">4 Paper Surfaces</strong>
+                <span data-i18n="readerPt4Val">Parchment · Crisp · Sepia · Night</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="feature-split feature-split--reverse">
+          <div class="editorial-detail">
+            <h3 data-i18n="offlineHeading">On-Demand External llama-server (Zero Installer Bloat)</h3>
+            <p data-i18n="offlineBody">
+              The desktop installer stays lean at 13.2 MiB. When you want 100% private offline translation, RAFF downloads llama-server (Vulkan GPU or CPU) and your chosen GGUF models into %LOCALAPPDATA%, launching on demand and auto-stopping after idle timeout to free RAM.
+            </p>
+            <ul class="detail-list">
+              <li>
+                <strong data-i18n="offlinePt1Title">Curated MT Models</strong>
+                <span data-i18n="offlinePt1Val">Hy-MT3 1.8B/7B · TranslateGemma 4B · Qwen 3.5</span>
+              </li>
+              <li>
+                <strong data-i18n="offlinePt2Title">Open Discovery</strong>
+                <span data-i18n="offlinePt2Val">Live Hugging Face GGUF search + local import</span>
+              </li>
+              <li>
+                <strong data-i18n="offlinePt3Title">Idle RAM Protection</strong>
+                <span data-i18n="offlinePt3Val">Auto-stops server after configurable idle window</span>
+              </li>
+              <li>
+                <strong data-i18n="offlinePt4Title">Secret Isolation</strong>
+                <span class="mono-pill" data-i18n="offlinePt4Val">Cloud API keys encrypted in OS Credential Manager</span>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="shot-frame">
+            <button type="button" class="shot-trigger" data-open-lightbox="local-ai" aria-label="Inspect Offline Translation Models Explorer">
+              <img
+                src="screenshots/07-offline-translation-models.webp"
+                alt="Offline Translation Models Explorer managing external llama-server and GGUF models"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+            <figcaption class="shot-caption">
+              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span class="mono">Vulkan / CPU · External %LOCALAPPDATA%</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 2: Connected Knowledge Workbench (Graph / Roadmaps / Hardcover Series) -->
+    <section id="knowledge" class="band">
+      <div class="wrap">
+        <div class="band-header">
+          <h2 class="band-title" data-i18n="bandKnowledgeTitle">Turn a passive folder of PDFs into a living knowledge network</h2>
+          <p class="band-desc" data-i18n="bandKnowledgeDesc">
+            RAFF extracts series, authors, prerequisites, and OpenAlex scientific concepts to connect every book visually — then guides you from Foundations to Mastery.
+          </p>
+        </div>
+
+        <div class="workbench-tabs" role="tablist" aria-label="Knowledge tools">
+          <button type="button" role="tab" aria-selected="true" aria-controls="panel-graph" class="workbench-tab">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.6 7.5 10.7 15"/><path d="M15.4 7.5 13.3 15"/><path d="M9 6h6"/></svg>
+            <span data-i18n="wbTabGraph">60 FPS Knowledge Graph</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="panel-roadmap" class="workbench-tab">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="12" cy="20" r="2"/><path d="M12 6v12M8 12h8"/></svg>
+            <span data-i18n="wbTabRoadmap">roadmap.sh Learning Trees</span>
+          </button>
+          <button type="button" role="tab" aria-selected="false" aria-controls="panel-series" class="workbench-tab">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+            <span data-i18n="wbTabSeries">Hardcover Series Tracker</span>
+          </button>
+        </div>
+
+        <div id="panel-graph" role="tabpanel" class="workbench-panel">
+          <figure class="shot-frame">
+            <button type="button" class="shot-trigger" data-open-lightbox="graph" aria-label="Inspect Obsidian-style 60 FPS Knowledge Graph">
+              <img
+                src="screenshots/03-knowledge-graph-obsidian.webp"
+                alt="60 FPS Obsidian-style interactive Knowledge Graph with force physics and domain groups"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </button>
+            <figcaption class="shot-caption">
+              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span class="mono">HTML5 Canvas · Spatial Hash Physics</span>
+            </figcaption>
+          </figure>
+          <aside class="workbench-notes">
+            <h3 data-i18n="wbGraphHeading">Obsidian-Style 60 FPS Canvas Constellation</h3>
+            <p data-i18n="wbGraphBody">
+              A custom HTML5 Canvas physics engine accelerated by spatial hashing renders dense book clusters smoothly with live node dragging, progressive zoom-based label culling, and directional prerequisite arrows.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbGraphPt1">Global Graph + Local Graph (1–3 hop neighborhood) on double-click</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbGraphPt2">Collapsible Display, Forces, and Domain Color Groups controls</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbGraphPt3">Enriched automatically with OpenAlex academic concepts &amp; Hardcover tags</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div id="panel-roadmap" role="tabpanel" class="workbench-panel" hidden>
+          <figure class="shot-frame">
+            <button type="button" class="shot-trigger" data-open-lightbox="roadmap" aria-label="Inspect roadmap.sh Career Learning Trees">
+              <img
+                src="screenshots/05-roadmap-learning-paths.webp"
+                alt="Interactive roadmap.sh Career Learning Paths tree with Foundations, Practice, and Mastery branches"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+              />
+            </button>
+            <figcaption class="shot-caption">
+              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span class="mono">Progressive Track Builder · SVG Connectors</span>
+            </figcaption>
+          </figure>
+          <aside class="workbench-notes">
+            <h3 data-i18n="wbRoadmapHeading">Interactive roadmap.sh Career Learning Trees</h3>
+            <p data-i18n="wbRoadmapBody">
+              Auto-curate or hand-craft structured study paths from your existing files. Books are arranged across Foundations, Practice, and Mastery branches with live reading progress synced from the reader.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbRoadmapPt1">Visual milestone spine with live completion percentages</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbRoadmapPt2">Side inspector to jump straight to the book’s last read page</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbRoadmapPt3">Zero external subscriptions — built purely from books you own</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <div id="panel-series" role="tabpanel" class="workbench-panel" hidden>
+          <figure class="shot-frame">
+            <button type="button" class="shot-trigger" data-open-lightbox="series" aria-label="Inspect Hardcover Series Tracker and Citations">
+              <img
+                src="screenshots/06-book-details-series-tracker.webp"
+                alt="Book Details screen showing Hardcover Series Tracker with owned vs missing volumes and citation buttons"
+                width="1600"
+                height="1000"
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+              />
+            </button>
+            <figcaption class="shot-caption">
+              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span class="mono">Hardcover GraphQL · APA / MLA / IEEE / BibTeX</span>
+            </figcaption>
+          </figure>
+          <aside class="workbench-notes">
+            <h3 data-i18n="wbSeriesHeading">Hardcover Series Tracker &amp; Academic Citations</h3>
+            <p data-i18n="wbSeriesBody">
+              Automatically maps ordered series (#1, #2, #3...) against your local shelf, showing owned volumes ready to open and missing volumes with 1-click legal Open Access search.
+            </p>
+            <ul class="check-list">
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbSeriesPt1">Hardcover GraphQL API integration with local-library series fallback</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbSeriesPt2">1-click APA, MLA, IEEE, and BibTeX citation generator</span>
+              </li>
+              <li>
+                <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="wbSeriesPt3">Metadata completeness score, custom tags, shelves, and personal Markdown reviews</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 3: Bilingual Design Systems + Legal Open Books / OPDS -->
+    <section id="bilingual-opds" class="band band-shelf">
+      <div class="wrap">
+        <div class="band-header">
+          <h2 class="band-title" data-i18n="bandBilingualTitle">Native Arabic RTL / English LTR craft &amp; legal Open Books</h2>
+          <p class="band-desc" data-i18n="bandBilingualDesc">
+            Every margin, icon, sidebar, and typography pairing mirrors structurally via CSS logical properties — and you can test the exact app design systems live on this page right now.
+          </p>
+        </div>
+
+        <div class="dual-showcase">
+          <article class="dual-col">
+            <figure class="shot-frame">
+              <button type="button" class="shot-trigger" data-open-lightbox="light" aria-label="Inspect English LTR Readwise Warm Paper Light Mode">
+                <img
+                  src="screenshots/02-home-english-light.webp"
+                  srcset="screenshots/02-home-english-light-800w.webp 800w, screenshots/02-home-english-light.webp 1600w"
+                  sizes="(max-width: 760px) 94vw, 46vw"
+                  alt="RAFF / Maktaba English LTR interface in Readwise Warm Paper Light Mode"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <figcaption class="shot-caption">
+                <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+                <span class="mono">Readwise Paper · English LTR</span>
+              </figcaption>
+            </figure>
+            <h3 data-i18n="bilingualHeading">Four Design Systems + WCAG AAA High Contrast</h3>
+            <p data-i18n="bilingualBody">
+              Switch instantaneously between Fluent 2 Dark, Readwise Warm Paper Light, IBM Carbon v11, and GitHub Primer. Arabic typography strictly avoids letter-spacing distortion and preserves Western ASCII numerals (0-9) for crisp technical scanning.
+            </p>
+            <div class="inline-try-row">
+              <button id="try-readwise-btn" type="button" class="try-btn" data-i18n="tryReadwiseBtn">Preview Readwise Paper Light</button>
+              <button id="try-fluent-btn" type="button" class="try-btn" data-i18n="tryFluentBtn">Preview Fluent 2 Dark</button>
+              <button id="try-rtl-btn" type="button" class="try-btn" data-i18n="tryRtlBtn">Switch Page to Arabic (RTL)</button>
+            </div>
+          </article>
+
+          <article class="dual-col">
+            <figure class="shot-frame">
+              <button type="button" class="shot-trigger" data-open-lightbox="opds" aria-label="Inspect Legal Open Books and OPDS 1.2 Explorer">
+                <img
+                  src="screenshots/08-open-catalog-opds.webp"
+                  alt="Open Books and OPDS 1.2 Explorer displaying DOAB open-access monographs and custom OPDS feeds"
+                  width="1600"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
+              <figcaption class="shot-caption">
+                <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+                <span class="mono">DOAB · Gutenberg · Standard Ebooks · OPDS 1.2</span>
+              </figcaption>
+            </figure>
+            <h3 data-i18n="opdsHeading">Legal Open Books &amp; Custom OPDS 1.2 Explorer</h3>
+            <p data-i18n="opdsBody">
+              Search peer-reviewed DOAB / OAPEN computer-science PDFs, Project Gutenberg, and Standard Ebooks — or connect your self-hosted Calibre-Web or Kavita OPDS 1.2 server. Every download enforces SSRF validation, PDF/EPUB magic-byte checks, and SHA-256 deduplication.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 4: System Architecture SVG & Engineering Ledger -->
+    <section id="architecture" class="band">
+      <div class="wrap">
+        <div class="band-header">
+          <h2 class="band-title" data-i18n="bandArchTitle">Engineered for speed, safety, and zero lock-in</h2>
+          <p class="band-desc" data-i18n="bandArchDesc">
+            Every layer—from Rust’s parallel scanner and scoped Tauri asset streaming to TypeScript Anti-Corruption mappers and 282 CI-verified tests—is designed to protect your files and keep large libraries effortless.
+          </p>
+        </div>
+
+        <div class="arch-diagram-wrap" dir="ltr">
+          <svg class="arch-svg" viewBox="0 0 1120 290" role="img" aria-label="RAFF / Maktaba system architecture diagram from React 19 UI through Tauri v2 IPC to Rust native services, SQLite FTS5, OS Keyring, and external llama-server">
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--accent-primary)" />
+              </marker>
+            </defs>
+
+            <!-- Column 1: React 19 UI -->
+            <rect x="14" y="20" width="246" height="250" rx="8" fill="var(--bg-canvas)" stroke="var(--border-strong)" stroke-width="1.2"/>
+            <text x="32" y="48" fill="var(--accent-primary-strong)" font-family="var(--font-mono)" font-size="11.5" font-weight="600">FRONTEND · REACT 19 + TS</text>
+            <rect x="30" y="64" width="214" height="54" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="44" y="87" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600">Virtualized Views &amp; Reader</text>
+            <text x="44" y="106" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">PDF.js · epub.js · 60 FPS Canvas</text>
+
+            <rect x="30" y="130" width="214" height="54" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="44" y="153" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600">Sliced Zustand Store</text>
+            <text x="44" y="172" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">UI · Catalog · Reader · Study</text>
+
+            <rect x="30" y="196" width="214" height="56" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="44" y="219" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="13" font-weight="600">Anti-Corruption Mappers</text>
+            <text x="44" y="238" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10.5">Strict IPC Validation · Zero any</text>
+
+            <!-- Bridge Arrows -->
+            <line x1="260" y1="95" x2="318" y2="95" stroke="var(--accent-primary)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <line x1="260" y1="224" x2="318" y2="224" stroke="var(--accent-primary)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+
+            <!-- Column 2: Tauri v2 Bridge -->
+            <rect x="322" y="20" width="176" height="250" rx="8" fill="var(--bg-shelf)" stroke="var(--border-strong)" stroke-width="1.2"/>
+            <text x="340" y="48" fill="var(--accent-primary-strong)" font-family="var(--font-mono)" font-size="11.5" font-weight="600">TAURI v2 BRIDGE</text>
+            <rect x="338" y="68" width="144" height="74" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="350" y="92" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">Scoped asset://</text>
+            <text x="350" y="111" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">HTTP Range Stream</text>
+            <text x="350" y="127" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">50+ MB PDFs</text>
+
+            <rect x="338" y="160" width="144" height="90" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="350" y="185" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">Typed Commands</text>
+            <text x="350" y="204" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Async Tokio Tasks</text>
+            <text x="350" y="220" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Progress Events</text>
+            <text x="350" y="236" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Single Instance</text>
+
+            <!-- Bridge to Rust -->
+            <line x1="498" y1="145" x2="554" y2="145" stroke="var(--accent-primary)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+
+            <!-- Column 3: Rust Core -->
+            <rect x="558" y="20" width="278" height="250" rx="8" fill="var(--bg-canvas)" stroke="var(--border-strong)" stroke-width="1.2"/>
+            <text x="576" y="48" fill="var(--accent-primary-strong)" font-family="var(--font-mono)" font-size="11.5" font-weight="600">RUST NATIVE ENGINE</text>
+
+            <rect x="574" y="64" width="246" height="44" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="588" y="90" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">Scanner · Dry-Run · Atomic Undo</text>
+
+            <rect x="574" y="116" width="246" height="44" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="588" y="142" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">Knowledge Graph · FSRS v5 · Export</text>
+
+            <rect x="574" y="168" width="246" height="44" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="588" y="194" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">Universal AI Gateway + PDF Reflow</text>
+
+            <rect x="574" y="220" width="246" height="36" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="588" y="242" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12" font-weight="600">Hardcover · OpenAlex · OPDS 1.2</text>
+
+            <!-- Rust to Data/Runtime -->
+            <line x1="836" y1="86" x2="884" y2="86" stroke="var(--status-sage)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <line x1="836" y1="164" x2="884" y2="164" stroke="var(--status-sage)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <line x1="836" y1="234" x2="884" y2="234" stroke="var(--status-sage)" stroke-width="1.6" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+
+            <!-- Column 4: Persistence & External Local Runtime -->
+            <rect x="888" y="20" width="218" height="250" rx="8" fill="var(--bg-shelf)" stroke="var(--border-strong)" stroke-width="1.2"/>
+            <text x="904" y="48" fill="var(--status-sage)" font-family="var(--font-mono)" font-size="11.5" font-weight="600">STORAGE &amp; ISOLATION</text>
+
+            <rect x="904" y="64" width="186" height="60" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="916" y="88" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">SQLite WAL + FTS5</text>
+            <text x="916" y="108" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Books · Graph · Translations</text>
+
+            <rect x="904" y="136" width="186" height="54" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="916" y="159" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">OS Keyring Vault</text>
+            <text x="916" y="177" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Zero Plaintext Secrets</text>
+
+            <rect x="904" y="202" width="186" height="54" rx="6" fill="var(--bg-surface)" stroke="var(--border-subtle)"/>
+            <text x="916" y="225" fill="var(--ink-primary)" font-family="var(--font-sans)" font-size="12.5" font-weight="600">External llama-server</text>
+            <text x="916" y="243" fill="var(--ink-muted)" font-family="var(--font-mono)" font-size="10">Vulkan/CPU · Auto-Idle</text>
+          </svg>
+        </div>
+
+        <div class="ledger-grid">
+          <div class="ledger-col">
+            <h3>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span data-i18n="ledgerPerfTitle">Performance &amp; Native Rust Core</span>
+            </h3>
+            <table class="ledger-table">
+              <tbody>
+                <tr><th data-i18n="pRow1K">Parallel Scanning</th><td data-i18n="pRow1V">rayon SHA-256 hashing + lopdf/zip extraction across 1,000+ files</td></tr>
+                <tr><th data-i18n="pRow2K">Large PDF Streaming</th><td data-i18n="pRow2V">Scoped Tauri asset:// HTTP Range transport (zero whole-file copy)</td></tr>
+                <tr><th data-i18n="pRow3K">Deep Search (FTS5)</th><td data-i18n="pRow3V">SQLite WAL + FTS5 with Arabic tashkeel &amp; letter normalization</td></tr>
+                <tr><th data-i18n="pRow4K">60 FPS Virtualization</th><td data-i18n="pRow4V">@tanstack/react-virtual catalog grid + spatial-hash graph canvas</td></tr>
+                <tr><th data-i18n="pRow5K">Guarded Maintenance</th><td data-i18n="pRow5V">Live DB health, safe VACUUM pre-checks &amp; orphan cover pruning</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="ledger-col">
+            <h3>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span data-i18n="ledgerSecTitle">Security, Safety &amp; CI Verification</span>
+            </h3>
+            <table class="ledger-table">
+              <tbody>
+                <tr><th data-i18n="sRow1K">Encrypted Secrets</th><td data-i18n="sRow1V">OS Credential Manager (keyring crate) — zero plaintext keys in SQLite</td></tr>
+                <tr><th data-i18n="sRow2K">Non-Destructive Disk Ops</th><td data-i18n="sRow2V">Read-only Dry-Run preview, Windows Recycle Bin, atomic undo journal</td></tr>
+                <tr><th data-i18n="sRow3K">Privacy Shield</th><td data-i18n="sRow3V">Automatic scan exclusion of personal folders &amp; short non-book PDFs</td></tr>
+                <tr><th data-i18n="sRow4K">XSS &amp; SSRF Hardening</th><td data-i18n="sRow4V">EPUB HTML sanitizer + HTTPS/localhost OPDS &amp; magic-byte download guards</td></tr>
+                <tr><th data-i18n="sRow5K">Automated CI (3/3 Green)</th><td data-i18n="sRow5V">88 Rust tests (clippy -D warnings) · 174 Vitest · 20 Chromium E2E</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 5: Windows Download & Release Integrity -->
+    <section id="install" class="band band-shelf">
+      <div class="wrap install-grid">
+        <div>
+          <h2 class="band-title" data-i18n="installTitle">Download RAFF / Maktaba for Windows</h2>
+          <p class="band-desc" data-i18n="installBody">
+            Install the compact 13.2 MiB Windows x64 setup directly from GitHub Releases. Offline-first, zero subscriptions, and zero pre-bundled AI model bloat.
+          </p>
+          <div class="hero-actions" style="margin-top:20px">
+            <a class="btn btn-primary" href="https://github.com/Mohamedredaaa/raff-maktaba/releases/latest" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+              <span data-i18n="installReleaseBtn">Download v1.0.0 Installer (13.2 MiB)</span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/Mohamedredaaa/raff-maktaba/releases" target="_blank" rel="noopener" data-i18n="installRepoBtn">All Releases &amp; Notes</a>
+          </div>
+          <div class="doc-links">
+            <a href="https://github.com/Mohamedredaaa/raff-maktaba/releases/tag/v1.0.0" target="_blank" rel="noopener" data-i18n="docRelease">Release Notes (v1.0.0)</a>
+            <a href="#architecture" data-i18n="docArch">Architecture Overview</a>
+            <a href="#reader-ai" data-i18n="docReader">Reader &amp; Offline AI</a>
+            <a href="#knowledge" data-i18n="docKnowledge">Graph &amp; Roadmaps</a>
+          </div>
+        </div>
+
+        <div class="code-panel">
+          <div class="code-panel-bar">
+            <span>Windows x64 Installer · SHA-256 Verification</span>
+            <button id="copy-cmd-btn" type="button" class="copy-btn" data-i18n="copyBtn">Copy</button>
+          </div>
+          <pre><code id="quickstart-code"># Package: Raff Maktaba_1.0.0_x64-setup.exe (13.19 MiB)
+# Requirements: Windows 10 / 11 (64-bit, WebView2 built-in)
+
+# Verify installer integrity in PowerShell:
+(Get-FileHash ".\Raff Maktaba_1.0.0_x64-setup.exe" -Algorithm SHA256).Hash
+# Expected:
+# 818EC98DB02FAFCB47ED3D677671D1516C2CCA5CBC0E7D248BD9F146A68D00DB</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span data-i18n="footerBuilt">RAFF / Maktaba · Offline-First Bilingual Library Sanctuary · Built by Mohamed Reda</span>
+      <div class="footer-links">
+        <a href="https://github.com/Mohamedredaaa/raff-maktaba/releases/latest" target="_blank" rel="noopener">Download v1.0.0</a>
+        <a href="https://github.com/Mohamedredaaa/raff-maktaba/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/Mohamedredaaa/raff-maktaba" target="_blank" rel="noopener">Showcase Page Repo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Native Light-Dismiss Lightbox Dialog -->
+  <dialog id="lightbox-dialog" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-head">
+      <h2 id="lightbox-title" class="lightbox-title">Screenshot Preview</h2>
+      <div class="lightbox-controls">
+        <button id="lightbox-prev" type="button" class="ctrl-btn" data-i18n="lbPrev">Previous</button>
+        <button id="lightbox-next" type="button" class="ctrl-btn" data-i18n="lbNext">Next</button>
+        <button id="lightbox-close" type="button" class="ctrl-btn" data-i18n="lbClose">Close</button>
+      </div>
+    </div>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="screenshots/01-hero-home-sanctuary.webp" alt="Full resolution application screenshot" width="1600" height="1000" loading="lazy" fetchpriority="low" decoding="async" />
+    </div>
+    <div class="lightbox-foot">
+      <span id="lightbox-caption"></span>
+      <span id="lightbox-counter" class="mono tabular">1 / 8</span>
+    </div>
+  </dialog>
+
+  <script src="assets/showcase.js" defer></script>
+</body>
+</html>
