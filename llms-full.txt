@@ -14,8 +14,8 @@
 | **Pricing / Account** | Free desktop release; 100% offline-first; no account, cloud lock-in, or subscription required |
 | **Installer File** | `Raff Maktaba_1.0.0_x64-setup.exe` (`13.19 MiB` / `13.2 MiB`) |
 | **Installer SHA-256** | `818EC98DB02FAFCB47ED3D677671D1516C2CCA5CBC0E7D248BD9F146A68D00DB` |
-| **English Showcase** | `https://mohamedredaaa.github.io/raff-maktaba/` |
-| **Arabic Showcase** | `https://mohamedredaaa.github.io/raff-maktaba/ar/` |
+| **Arabic Showcase (Default)** | `https://mohamedredaaa.github.io/raff-maktaba/` |
+| **English Showcase** | `https://mohamedredaaa.github.io/raff-maktaba/en/` |
 | **Official Download** | `https://github.com/Mohamedredaaa/raff-maktaba/releases/latest` |
 | **Public Releases Repo** | `https://github.com/Mohamedredaaa/raff-maktaba` |
 
@@ -86,4 +86,4 @@ Technical readers, researchers, and bilingual Arabic/English learners who accumu
 - **س: ما هو تطبيق رَفّ / مكتبة؟**
   ج: تطبيق سطح مكتب أصلي لنظام ويندوز بحجم 13.2 MiB مبني بـ Tauri v2 وRust وReact 19 وSQLite FTS5 لتنظيم وقراءة وترجمة أكثر من 1,000 كتاب PDF وEPUB أوفلاين بالكامل، مع ترجمة متوازية 50/50 وخريطة معرفة 60 FPS وشجرة مسارات تعلم وقاموس FSRS v5.
 - **س: أين يمكن تحميل النسخة الرسمية لتطبيق رَفّ؟**
-  ج: عبر صفحة الإصدارات الرسمية `https://github.com/Mohamedredaaa/raff-maktaba/releases/latest` أو الموقع التعريفي `https://mohamedredaaa.github.io/raff-maktaba/ar/`.
+  ج: عبر صفحة الإصدارات الرسمية `https://github.com/Mohamedredaaa/raff-maktaba/releases/latest` أو الموقع التعريفي `https://mohamedredaaa.github.io/raff-maktaba/`.

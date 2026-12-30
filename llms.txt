@@ -15,8 +15,8 @@
 
 ## Canonical URLs
 
-- [Official Showcase Website (English)](https://mohamedredaaa.github.io/raff-maktaba/): Interactive product tour, live Arabic RTL / English LTR mirroring, 4 Design Systems + WCAG AAA High Contrast preview, architecture diagram, and download verification.
-- [الموقع الرسمي باللغة العربية (رَفّ / مكتبة)](https://mohamedredaaa.github.io/raff-maktaba/ar/): النسخة العربية الكاملة لصفحة العرض والتحميل.
+- [الموقع الرسمي (العربية — الافتراضي)](https://mohamedredaaa.github.io/raff-maktaba/): جولة تفاعلية في تطبيق رَفّ / مكتبة مع تجربة التبديل الحي بين العربية والإنجليزية و4 أنظمة تصميم ووضع التباين العالي WCAG AAA.
+- [Official Showcase Website (English)](https://mohamedredaaa.github.io/raff-maktaba/en/): English canonical edition of the interactive product tour, architecture overview, and Windows installer download.
 - [Windows x64 Installer Download (Latest Release)](https://github.com/Mohamedredaaa/raff-maktaba/releases/latest): Direct GitHub Release for `Raff Maktaba_1.0.0_x64-setup.exe` (`13.19 MiB`).
 - [Full Technical & GEO Context (`llms-full.txt`)](https://mohamedredaaa.github.io/raff-maktaba/llms-full.txt): Extended architecture, feature specifications, comparisons vs. Calibre/Zotero/Readwise, and bilingual FAQ for AI assistants.
 - [XML Sitemap](https://mohamedredaaa.github.io/raff-maktaba/sitemap.xml): Canonical page and screenshot index.

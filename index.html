@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="sanctuary_night" data-design-system="fluent" data-contrast="high">
+<html lang="ar" dir="rtl" data-theme="sanctuary_night" data-design-system="fluent" data-contrast="high">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -8,7 +8,7 @@
     (function () {
       try {
         var r = document.documentElement;
-        var lang = localStorage.getItem('raff_site_lang_v1');
+        var lang = localStorage.getItem('raff_site_lang_v2');
         if (!r.getAttribute('data-lock-lang') && (lang === 'ar' || lang === 'en')) {
           r.lang = lang;
           r.dir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -24,210 +24,218 @@
       } catch (e) {}
     })();
   </script>
-  <title>RAFF / Maktaba (رَفّ) — Offline Bilingual Smart Library, PDF/EPUB AI Reader &amp; Knowledge Graph for Windows</title>
-  <meta name="description" content="RAFF / Maktaba (رَفّ): 13.2 MiB offline Windows PDF/EPUB library organizer, 50/50 parallel AI translator, 60 FPS knowledge graph &amp; FSRS v5 vocabulary studio." />
-  <meta name="keywords" content="RAFF Maktaba, رَفّ, مكتبة ذكية, offline PDF reader, EPUB library organizer, parallel AI book translation, llama-server GGUF, Obsidian knowledge graph, FSRS v5 flashcards, roadmap.sh learning paths, Tauri v2, SQLite FTS5, Arabic RTL library app, Calibre alternative Windows" />
+  <title>رَفّ / مكتبة (RAFF) — مكتبة ذكية أوفلاين وقارئ كتب PDF/EPUB بالذكاء الاصطناعي وخريطة معرفة لويندوز</title>
+  <meta name="description" content="تطبيق رَفّ / مكتبة (RAFF / Maktaba): برنامج ويندوز أصلي بحجم 13.2 MiB لتنظيم أكثر من 1,000 كتاب PDF وEPUB أوفلاين، بترجمة متوازية 50/50 وخريطة معرفة 60 FPS وقاموس FSRS v5." />
+  <meta name="keywords" content="تطبيق رف, رَفّ مكتبة, برنامج تنظيم الكتب PDF, قارئ كتب PDF أوفلاين, ترجمة كتب PDF بالذكاء الاصطناعي, مكتبة ذكية لويندوز, بديل Calibre عربي, خريطة معرفة Obsidian, بطاقات FSRS, RAFF Maktaba, Tauri SQLite FTS5" />
   <meta name="author" content="Mohamed Reda" />
   <meta name="application-name" content="RAFF / Maktaba" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="theme-color" content="#040609" media="(prefers-color-scheme: dark)" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <link rel="canonical" href="https://mohamedredaaa.github.io/raff-maktaba/" />
-  <link rel="alternate" hreflang="en" href="https://mohamedredaaa.github.io/raff-maktaba/" />
-  <link rel="alternate" hreflang="ar" href="https://mohamedredaaa.github.io/raff-maktaba/ar/" />
+  <link rel="alternate" hreflang="ar" href="https://mohamedredaaa.github.io/raff-maktaba/" />
+  <link rel="alternate" hreflang="en" href="https://mohamedredaaa.github.io/raff-maktaba/en/" />
   <link rel="alternate" hreflang="x-default" href="https://mohamedredaaa.github.io/raff-maktaba/" />
   <link rel="manifest" href="site.webmanifest" />
   <link rel="alternate" type="text/plain" title="LLMs.txt — AI &amp; Search Engine Summary" href="https://mohamedredaaa.github.io/raff-maktaba/llms.txt" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="RAFF / Maktaba (رَفّ)" />
-  <meta property="og:locale" content="en_US" />
-  <meta property="og:locale:alternate" content="ar_EG" />
-  <meta property="og:title" content="RAFF / Maktaba (رَفّ) — Offline Bilingual Smart Library &amp; AI Study Sanctuary" />
-  <meta property="og:description" content="13.2 MiB native Tauri v2 + Rust Windows library organizer for 1,000+ PDF/EPUB books, 50/50 parallel offline AI reader, 60 FPS Obsidian-style knowledge graph, and FSRS v5 vocabulary studio." />
+  <meta property="og:locale" content="ar_EG" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="رَفّ / مكتبة (RAFF) — مكتبتك الذكية أوفلاين وقارئ الكتب بالذكاء الاصطناعي" />
+  <meta property="og:description" content="تطبيق ويندوز أصلي بحجم 13.2 MiB لتنظيم الكتب أوفلاين، ترجمة متوازية 50/50 عبر llama-server، خريطة معرفة 60 FPS، وشجرة مسارات تعلم وقاموس FSRS v5." />
   <meta property="og:image" content="https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp" />
   <meta property="og:image:width" content="1600" />
   <meta property="og:image:height" content="1000" />
-  <meta property="og:image:alt" content="RAFF / Maktaba (رَفّ) Home Reading Sanctuary in Fluent 2 Dark Mode showing Continue Reading and Favorite Books" />
+  <meta property="og:image:alt" content="الشاشة الرئيسية لتطبيق رَفّ / مكتبة بالوضع الداكن تعرض متابعة القراءة والكتب المفضلة" />
   <meta property="og:url" content="https://mohamedredaaa.github.io/raff-maktaba/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="RAFF / Maktaba (رَفّ) — Offline Bilingual Smart Library &amp; AI Reader" />
-  <meta name="twitter:description" content="13.2 MiB native Windows PDF/EPUB organizer, 50/50 parallel offline AI translator (llama-server), 60 FPS knowledge graph, and FSRS v5 vocabulary studio." />
+  <meta name="twitter:title" content="رَفّ / مكتبة (RAFF) — مكتبة ذكية أوفلاين وقارئ PDF/EPUB بالذكاء الاصطناعي" />
+  <meta name="twitter:description" content="تطبيق ويندوز أصلي بحجم 13.2 MiB لتنظيم وقراءة وترجمة أكثر من 1,000 كتاب أوفلاين مع خريطة معرفة 60 FPS وقاموس FSRS v5." />
   <meta name="twitter:image" content="https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp" />
   <meta name="twitter:image:alt" content="RAFF / Maktaba Home Reading Sanctuary screenshot" />
   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebSite",
+      "@id": "https://mohamedredaaa.github.io/raff-maktaba/#website",
+      "url": "https://mohamedredaaa.github.io/raff-maktaba/",
+      "name": "رَفّ / مكتبة (RAFF / Maktaba)",
+      "alternateName": [
+        "رَفّ",
+        "مكتبة ذكية",
+        "RAFF Maktaba"
+      ],
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "publisher": {
+        "@type": "Person",
+        "@id": "https://github.com/Mohamedredaaa#person",
+        "name": "Mohamed Reda",
+        "url": "https://github.com/Mohamedredaaa",
+        "email": "mailto:moamer.work@gmail.com",
+        "sameAs": [
+          "https://github.com/Mohamedredaaa",
+          "https://www.linkedin.com/in/mohamed-amer-2b5754190/"
+        ]
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://mohamedredaaa.github.io/raff-maktaba/#webpage",
+      "url": "https://mohamedredaaa.github.io/raff-maktaba/",
+      "name": "رَفّ / مكتبة (RAFF) — مكتبة ذكية أوفلاين وقارئ كتب PDF/EPUB بالذكاء الاصطناعي لويندوز",
+      "isPartOf": {
+        "@id": "https://mohamedredaaa.github.io/raff-maktaba/#website"
+      },
+      "mainEntity": {
+        "@id": "https://mohamedredaaa.github.io/raff-maktaba/#software"
+      },
+      "inLanguage": "ar",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-30",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp",
+        "width": 1600,
+        "height": 1000
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mohamedredaaa.github.io/raff-maktaba/#software",
+      "name": "رَفّ / مكتبة (RAFF / Maktaba)",
+      "alternateName": [
+        "رَفّ",
+        "مكتبة",
+        "RAFF Maktaba"
+      ],
+      "description": "تطبيق سطح مكتب أصلي لويندوز بحجم 13.2 MiB لتنظيم وقراءة وترجمة أكثر من 1,000 كتاب PDF وEPUB أوفلاين بالكامل، مع ترجمة متوازية 50/50 وخريطة معرفة 60 FPS بأسلوب Obsidian وشجرة مسارات تعلم roadmap.sh وقاموس FSRS v5.",
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "قارئ كتب إلكترونية ومنظم مكتبة ذكية",
+      "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+      "softwareVersion": "1.0.0",
+      "fileSize": "13.2MB",
+      "inLanguage": [
+        "ar",
+        "en"
+      ],
+      "isAccessibleForFree": true,
+      "url": "https://mohamedredaaa.github.io/raff-maktaba/",
+      "downloadUrl": "https://github.com/Mohamedredaaa/raff-maktaba/releases/latest",
+      "releaseNotes": "https://github.com/Mohamedredaaa/raff-maktaba/releases/tag/v1.0.0",
+      "datePublished": "2026-12-29",
+      "dateModified": "2026-12-30",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "author": {
+        "@id": "https://github.com/Mohamedredaaa#person"
+      },
+      "screenshot": [
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp",
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/02-home-english-light.webp",
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/03-knowledge-graph-obsidian.webp",
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/04-reader-parallel-translation.webp",
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/05-roadmap-learning-paths.webp",
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/06-book-details-series-tracker.webp",
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/07-offline-translation-models.webp",
+        "https://mohamedredaaa.github.io/raff-maktaba/screenshots/08-open-catalog-opds.webp"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mohamedredaaa.github.io/raff-maktaba/#faqpage",
+      "inLanguage": "ar",
+      "mainEntity": [
         {
-          "@type": "WebSite",
-          "@id": "https://mohamedredaaa.github.io/raff-maktaba/#website",
-          "url": "https://mohamedredaaa.github.io/raff-maktaba/",
-          "name": "RAFF / Maktaba (رَفّ)",
-          "alternateName": ["رَفّ / مكتبة", "RAFF Maktaba", "Maktaba Smart Library"],
-          "inLanguage": ["en", "ar"],
-          "publisher": {
-            "@type": "Person",
-            "@id": "https://github.com/Mohamedredaaa#person",
-            "name": "Mohamed Reda",
-            "url": "https://github.com/Mohamedredaaa",
-            "email": "mailto:moamer.work@gmail.com",
-            "sameAs": [
-              "https://github.com/Mohamedredaaa",
-              "https://www.linkedin.com/in/mohamed-amer-2b5754190/"
-            ]
+          "@type": "Question",
+          "name": "ما هو تطبيق رَفّ / مكتبة وكيف يختلف عن Calibre أو Zotero؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "رَفّ / مكتبة (RAFF / Maktaba) تطبيق سطح مكتب أصلي لويندوز بحجم 13.2 MiB مبني بـ Tauri v2 وRust وReact 19 وSQLite FTS5. يجمع في مكان واحد بين تنظيم الكتب دون مخاطرة، قارئ PDF/EPUB بترجمة متوازية 50/50، خريطة معرفة 60 FPS بأسلوب Obsidian، شجرة مسارات تعلم roadmap.sh، وقاموس تكرار متباعد FSRS v5 — ويدعم استيراد مكتبة Calibre والاتصال بخوادم Calibre-Web عبر OPDS 1.2."
           }
         },
         {
-          "@type": "WebPage",
-          "@id": "https://mohamedredaaa.github.io/raff-maktaba/#webpage",
-          "url": "https://mohamedredaaa.github.io/raff-maktaba/",
-          "name": "RAFF / Maktaba (رَفّ) — Offline Bilingual Smart Library, PDF/EPUB AI Reader & Knowledge Graph for Windows",
-          "isPartOf": { "@id": "https://mohamedredaaa.github.io/raff-maktaba/#website" },
-          "mainEntity": { "@id": "https://mohamedredaaa.github.io/raff-maktaba/#software" },
-          "inLanguage": "en",
-          "datePublished": "2026-12-29",
-          "dateModified": "2026-12-30",
-          "primaryImageOfPage": {
-            "@type": "ImageObject",
-            "url": "https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp",
-            "width": 1600,
-            "height": 1000
+          "@type": "Question",
+          "name": "هل يعمل تطبيق رَفّ أوفلاين بالكامل وبدون اشتراكات؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. الفهرسة والبحث النصي العميق SQLite FTS5 والقراءة والتعليقات وقاموس FSRS v5 وخريطة المعرفة والترجمة المحلية عبر llama-server GGUF كلها تعمل محلياً 100% على جهازك بدون حساب سحابي أو اشتراك شهري أو تتبع."
           }
         },
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://mohamedredaaa.github.io/raff-maktaba/#software",
-          "name": "RAFF / Maktaba",
-          "alternateName": ["رَفّ", "رَفّ / مكتبة", "Raff Maktaba"],
-          "description": "Compact 13.2 MiB offline-first bilingual (Arabic RTL & English LTR) Windows desktop library organizer, PDF/EPUB reader with 50/50 parallel AI translation, 60 FPS Obsidian-style knowledge graph, roadmap.sh career learning trees, and FSRS v5 vocabulary studio built with Tauri v2, Rust, React 19, and SQLite FTS5.",
-          "applicationCategory": "UtilitiesApplication",
-          "applicationSubCategory": "E-Book Reader & Library Manager",
-          "operatingSystem": "Windows 10, Windows 11 (64-bit)",
-          "softwareVersion": "1.0.0",
-          "fileSize": "13.2MB",
-          "inLanguage": ["en", "ar"],
-          "isAccessibleForFree": true,
-          "url": "https://mohamedredaaa.github.io/raff-maktaba/",
-          "downloadUrl": "https://github.com/Mohamedredaaa/raff-maktaba/releases/latest",
-          "releaseNotes": "https://github.com/Mohamedredaaa/raff-maktaba/releases/tag/v1.0.0",
-          "datePublished": "2026-12-29",
-          "dateModified": "2026-12-30",
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD",
-            "availability": "https://schema.org/InStock"
-          },
-          "author": { "@id": "https://github.com/Mohamedredaaa#person" },
-          "screenshot": [
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp",
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/02-home-english-light.webp",
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/03-knowledge-graph-obsidian.webp",
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/04-reader-parallel-translation.webp",
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/05-roadmap-learning-paths.webp",
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/06-book-details-series-tracker.webp",
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/07-offline-translation-models.webp",
-            "https://mohamedredaaa.github.io/raff-maktaba/screenshots/08-open-catalog-opds.webp"
-          ],
-          "featureList": [
-            "Compact 13.2 MiB native Windows x64 installer (Tauri v2 + Rust 2021 + React 19)",
-            "SQLite WAL + FTS5 deep full-text search with Arabic tashkeel normalization",
-            "50/50 parallel line-by-line PDF/EPUB translation cached persistently in SQLite",
-            "On-demand external llama-server (Vulkan GPU / CPU) GGUF offline translation models",
-            "60 FPS Obsidian-style Canvas knowledge graph with Global and Local (1-3 hops) views",
-            "Interactive roadmap.sh style career learning path trees synthesized from owned books",
-            "FSRS v5 spaced-repetition vocabulary studio with inline dotted reader highlights",
-            "Hardcover GraphQL series tracker and APA/MLA/IEEE/BibTeX citation generator",
-            "Legal Open Books and custom OPDS 1.2 explorer (DOAB, OAPEN, Gutenberg, Calibre-Web, Kavita)",
-            "Non-destructive Dry-Run disk organizer, SHA-256 duplicate review, and atomic 1-click undo"
-          ]
+          "@type": "Question",
+          "name": "لماذا حجم مثبّت ويندوز 13.2 MiB فقط رغم دعم الذكاء الاصطناعي المحلي؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يعتمد رَفّ على Rust وWebView2 المدمج في ويندوز بدلاً من Electron ولا يدمج أي أوزان نماذج ذكاء اصطناعي داخل التطبيق. عند الحاجة للترجمة أوفلاين، يقوم مستكشف النماذج بتحميل llama-server (Vulkan أو CPU) ونماذج GGUF مثل Hy-MT3 أو TranslateGemma في مجلد خارجي ويوقفه تلقائياً بعد مهلة خمول لتفريغ الرام."
+          }
         },
         {
-          "@type": "FAQPage",
-          "@id": "https://mohamedredaaa.github.io/raff-maktaba/#faqpage",
-          "inLanguage": "en",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "What is RAFF / Maktaba and how does it compare to Calibre or Zotero?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "RAFF / Maktaba (رَفّ) is a native 13.2 MiB Windows desktop app built with Tauri v2, Rust, React 19, and SQLite FTS5. Unlike general managers, it combines non-destructive disk organization, a 50/50 parallel AI PDF/EPUB translator, a 60 FPS Obsidian-style knowledge graph, roadmap.sh career learning trees, and an FSRS v5 vocabulary studio — and imports existing Calibre libraries or connects to Calibre-Web via OPDS 1.2."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does RAFF / Maktaba work 100% offline without subscriptions?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Library indexing, SQLite FTS5 search, PDF/EPUB reading, annotations, FSRS v5 flashcards, knowledge graphs, and external llama-server GGUF translation all run locally on your machine with zero cloud account, telemetry, or subscription fees."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why is the Windows installer only 13.2 MiB if it supports local AI?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "RAFF uses native Rust + Windows WebView2 instead of Electron and ships 0 MB of pre-bundled AI weights. When you want private offline translation, the built-in Models Explorer downloads llama-server (Vulkan GPU or CPU) and GGUF models like Hy-MT3 or TranslateGemma into %LOCALAPPDATA% outside the app folder and auto-stops after idle timeout."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Is it safe to organize 1,000+ books on my hard drive?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Every rename or folder reorganization runs in read-only Dry-Run preview mode first. SHA-256 duplicate cleanup moves files to the Windows Recycle Bin instead of permanent deletion, Privacy Shield excludes personal folders, and an atomic undo journal reverses applied operations in one click."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Does RAFF / Maktaba support Arabic PDFs, RTL layouts, and technical English books?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. The entire UI mirrors structurally between Arabic RTL and English LTR across 4 Design Systems (Fluent 2, Readwise Paper, IBM Carbon v11, GitHub Primer) plus WCAG AAA High Contrast. SQLite FTS5 normalizes Arabic tashkeel and letter forms, numbers remain crisp Western ASCII (0-9), and the reader reflows broken PDF columns cleanly."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How do I verify and install RAFF / Maktaba on Windows?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Download Raff Maktaba_1.0.0_x64-setup.exe (13.19 MiB) for Windows 10/11 64-bit from GitHub Releases and verify its SHA-256 checksum (818EC98DB02FAFCB47ED3D677671D1516C2CCA5CBC0E7D248BD9F146A68D00DB) using PowerShell Get-FileHash before running setup."
-              }
-            }
-          ]
+          "@type": "Question",
+          "name": "هل تنظيم أكثر من 1,000 كتاب على القرص الصلب آمن؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "كل عملية إعادة تسمية أو نقل تمر أولاً بمعاينة Dry-Run للقراءة فقط. حذف المكررات (SHA-256) يرسل النسخ إلى سلة محذوفات ويندوز وليس الحذف النهائي، ودرع الخصوصية يستبعد المجلدات الشخصية، مع سجل تراجع ذري يعكس التغييرات بضغطة واحدة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يدعم التطبيق الكتب العربية والواجهة RTL والكتب التقنية الإنجليزية معاً؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم. الواجهة تنعكس هيكلياً بالكامل بين العربية RTL والإنجليزية LTR عبر 4 أنظمة تصميم (Fluent 2 وReadwise الورقي وIBM Carbon وGitHub Primer) مع التباين العالي WCAG AAA، والبحث النصي يطبّع التشكيل والهمزات مع إبقاء الأرقام واضحة (0-9) وإصلاح التفاف أسطر PDF تلقائياً."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "كيف أحمّل وأتحقق من سلامة مثبّت رَفّ لويندوز؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "حمّل ملف Raff Maktaba_1.0.0_x64-setup.exe بحجم 13.19 MiB لنظام ويندوز 10/11 64-بت من صفحة الإصدارات الرسمية، وتحقق من بصمة SHA-256 (818EC98DB02FAFCB47ED3D677671D1516C2CCA5CBC0E7D248BD9F146A68D00DB) عبر أمر Get-FileHash في PowerShell قبل التثبيت."
+          }
         }
       ]
     }
+  ]
+}
   </script>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preload" as="image" type="image/webp" href="screenshots/01-hero-home-sanctuary.webp" imagesrcset="screenshots/01-hero-home-sanctuary-800w.webp 800w, screenshots/01-hero-home-sanctuary.webp 1600w" imagesizes="(max-width: 1060px) 94vw, 56vw" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@700&text=%D8%B1&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap" /></noscript>
   <link rel="stylesheet" href="assets/showcase.min.css" />
 </head>
 <body>
-  <a href="#main" class="skip-link">Skip to main content</a>
+  <a href="#main" class="skip-link">انتقل إلى المحتوى الرئيسي</a>
 
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="#top" aria-label="RAFF / Maktaba Home">
         <span class="brand-mark" lang="ar" dir="rtl" aria-hidden="true">ر</span>
         <span class="brand-text">
-          <span class="brand-name" data-i18n="brandName">RAFF / Maktaba</span>
+          <span class="brand-name" data-i18n="brandName">رَفّ · مكتبة</span>
           <span class="brand-ver">v1.0.0</span>
         </span>
       </a>
 
       <nav class="top-nav" aria-label="Primary sections">
-        <a href="#top" data-i18n="navTour">Tour</a>
-        <a href="#reader-ai" data-i18n="navReader">Reader &amp; AI</a>
-        <a href="#knowledge" data-i18n="navKnowledge">Knowledge</a>
-        <a href="#architecture" data-i18n="navArch">Architecture</a>
-        <a href="#install" data-i18n="navInstall">Install</a>
+        <a href="#top" data-i18n="navTour">جولة التطبيق</a>
+        <a href="#reader-ai" data-i18n="navReader">القارئ والذكاء</a>
+        <a href="#knowledge" data-i18n="navKnowledge">المعرفة</a>
+        <a href="#architecture" data-i18n="navArch">المعمارية</a>
+        <a href="#install" data-i18n="navInstall">التحميل</a>
       </nav>
 
       <div class="top-controls" role="group" aria-label="Live theme and language controls">
@@ -241,17 +249,17 @@
         <button id="theme-toggle-btn" type="button" class="ctrl-btn" aria-pressed="false" aria-label="Toggle Dark or Light Mode" title="Toggle Dark / Light Mode">
           <svg data-icon-moon width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           <svg data-icon-sun width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <span class="ctrl-theme-label" data-theme-label>Dark</span>
+          <span class="ctrl-theme-label" data-theme-label>داكن</span>
         </button>
 
         <button id="contrast-toggle-btn" type="button" class="ctrl-btn" aria-pressed="true" aria-label="Toggle WCAG AAA High Contrast" title="Toggle WCAG AAA High Contrast">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18Z" fill="currentColor"/></svg>
-          <span data-i18n="contrastLabel">AAA</span>
+          <span data-i18n="contrastLabel">تباين AAA</span>
         </button>
 
         <button id="lang-toggle-btn" type="button" class="ctrl-btn" aria-label="Switch Arabic RTL and English LTR" title="Switch Arabic RTL / English LTR">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
-          <span data-i18n="langToggle">عربي</span>
+          <span data-i18n="langToggle">EN</span>
         </button>
       </div>
     </div>
@@ -259,12 +267,12 @@
 
   <nav class="mobile-jump-nav" aria-label="Quick section navigation">
     <div class="wrap mobile-jump-inner">
-      <a href="#top" data-i18n="navTour">Tour</a>
-      <a href="#reader-ai" data-i18n="navReader">Reader &amp; AI</a>
-      <a href="#knowledge" data-i18n="navKnowledge">Knowledge</a>
-      <a href="#architecture" data-i18n="navArch">Architecture</a>
-      <a href="#faq" data-i18n="docFaq">FAQ</a>
-      <a href="#install" data-i18n="navInstall">Install</a>
+      <a href="#top" data-i18n="navTour">جولة التطبيق</a>
+      <a href="#reader-ai" data-i18n="navReader">القارئ والذكاء</a>
+      <a href="#knowledge" data-i18n="navKnowledge">المعرفة</a>
+      <a href="#architecture" data-i18n="navArch">المعمارية</a>
+      <a href="#faq" data-i18n="docFaq">الأسئلة الشائعة</a>
+      <a href="#install" data-i18n="navInstall">التحميل</a>
     </div>
   </nav>
 
@@ -273,39 +281,37 @@
     <section id="top" class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 class="hero-title" data-i18n="heroTitle">Your offline reading sanctuary for 1,000+ books.</h1>
-          <p class="hero-lead" data-i18n="heroLead">
-            A compact 13.2 MiB native desktop library organizer, PDF/EPUB reader with 50/50 parallel AI translation, 60 FPS Obsidian-style knowledge graph, and FSRS v5 vocabulary studio — built with Tauri v2, Rust, React 19, and SQLite FTS5.
-          </p>
+          <h1 class="hero-title" data-i18n="heroTitle">مكتبتك الذكية أوفلاين لأكثر من 1,000 كتاب.</h1>
+          <p class="hero-lead" data-i18n="heroLead">تطبيق سطح مكتب أصلي بحجم 13.2 MiB فقط يجمع بين تنظيم الكتب دون مخاطرة، قارئ PDF/EPUB بترجمة متوازية 50/50، خريطة معرفة 60 FPS بأسلوب Obsidian، وقاموس تكرار متباعد FSRS v5 — مبني بـ Tauri v2 وRust وReact 19 وSQLite FTS5.</p>
 
           <div class="hero-actions">
             <a id="primary-download-cta" class="btn btn-primary" href="https://github.com/Mohamedredaaa/raff-maktaba/releases/latest" target="_blank" rel="noopener">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-              <span data-i18n="ctaDownload">Download for Windows</span>
+              <span data-i18n="ctaDownload">تحميل مثبّت ويندوز</span>
               <bdi dir="ltr" class="btn-meta">v1.0.0 · 13.2 MiB</bdi>
             </a>
             <a class="btn btn-secondary" href="#reader-ai">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
-              <span data-i18n="ctaSource">Explore Feature Tour</span>
+              <span data-i18n="ctaSource">استكشاف مزايا التطبيق</span>
             </a>
           </div>
 
           <dl class="spec-ledger" aria-label="Technical specifications">
             <div class="spec-row">
               <dt class="spec-val" data-i18n="specEngineVal">Tauri v2 · Rust 2021</dt>
-              <dd class="spec-key" style="margin:0" data-i18n="specEngineKey">Native core &amp; HTTP Range streaming</dd>
+              <dd class="spec-key" style="margin:0" data-i18n="specEngineKey">محرك أصلي وبث Range لملفات PDF الضخمة</dd>
             </div>
             <div class="spec-row">
               <dt class="spec-val" data-i18n="specSearchVal">SQLite WAL + FTS5</dt>
-              <dd class="spec-key" style="margin:0" data-i18n="specSearchKey">Arabic &amp; English full-text concordance</dd>
+              <dd class="spec-key" style="margin:0" data-i18n="specSearchKey">بحث نصي عميق للعربية والإنجليزية</dd>
             </div>
             <div class="spec-row">
-              <dt class="spec-val tabular" data-i18n="specTestsVal">282 Passing Tests</dt>
+              <dt class="spec-val tabular" data-i18n="specTestsVal">282 اختباراً ناجحاً</dt>
               <dd class="spec-key" style="margin:0"><bdi dir="ltr" data-i18n="specTestsKey">88 Rust · 174 Vitest · 20 E2E</bdi></dd>
             </div>
             <div class="spec-row">
-              <dt class="spec-val tabular" data-i18n="specSizeVal">13.2 MiB Installer</dt>
-              <dd class="spec-key" style="margin:0" data-i18n="specSizeKey">0 bundled AI weights · external llama-server</dd>
+              <dt class="spec-val tabular" data-i18n="specSizeVal">مثبّت 13.2 MiB</dt>
+              <dd class="spec-key" style="margin:0" data-i18n="specSizeKey">0 أوزان AI مدمجة · llama-server خارجي</dd>
             </div>
           </dl>
         </div>
@@ -315,11 +321,11 @@
             <div class="window-chrome">
               <div class="window-title">
                 <span class="window-dot" aria-hidden="true"></span>
-                <span id="hero-window-title">RAFF / Maktaba — Home Reading Sanctuary</span>
+                <span id="hero-window-title">رَفّ / مكتبة — الشاشة الرئيسية للقراءة الهادئة</span>
               </div>
               <button id="hero-zoom-btn" type="button" class="window-zoom-btn">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg>
-                <span data-i18n="zoomBtn">Inspect</span>
+                <span data-i18n="zoomBtn">تكبير</span>
               </button>
             </div>
             <div id="hero-stage-viewport" class="window-viewport">
@@ -336,18 +342,18 @@
               />
             </div>
             <div class="stage-caption">
-              <span id="hero-stage-caption">Forgiving fuzzy search, Continue Reading focus card, and Favorite Books shelf in Fluent 2 Dark Mode.</span>
+              <span id="hero-stage-caption">بحث تقريبي ذكي يتجاوز الأخطاء الإملائية، بطاقة متابعة القراءة، ورف الكتب المفضلة بنظام Fluent 2 الداكن.</span>
               <span id="hero-stage-tag" class="stage-caption-tag">HOME SANCTUARY</span>
             </div>
           </div>
 
           <div class="stage-tabs" role="tablist" aria-label="Application screens">
-            <button type="button" role="tab" aria-selected="true" class="stage-tab" data-i18n="tabHome">Home Sanctuary</button>
-            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabReader">50/50 Reader</button>
-            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabGraph">Knowledge Graph</button>
-            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabRoadmap">Learning Trees</button>
-            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabLocalAi">Offline AI</button>
-            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabOpds">Open Books / OPDS</button>
+            <button type="button" role="tab" aria-selected="true" class="stage-tab" data-i18n="tabHome">الشاشة الرئيسية</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabReader">القارئ المتوازي</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabGraph">خريطة المعرفة</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabRoadmap">مسارات التعلم</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabLocalAi">نماذج أوفلاين</button>
+            <button type="button" role="tab" aria-selected="false" class="stage-tab" data-i18n="tabOpds">الكتب المفتوحة / OPDS</button>
           </div>
         </div>
       </div>
@@ -357,10 +363,8 @@
     <section id="reader-ai" class="band band-shelf">
       <div class="wrap">
         <div class="band-header">
-          <h2 class="band-title" data-i18n="bandReaderTitle">Distraction-free reading paired with hybrid offline &amp; cloud AI</h2>
-          <p class="band-desc" data-i18n="bandReaderDesc">
-            Open 50+ MB PDFs instantaneously via Tauri scoped asset:// HTTP Range streaming, study side-by-side with line-aligned translations cached in SQLite, and run open-weight GGUF models completely offline without bloating the app.
-          </p>
+          <h2 class="band-title" data-i18n="bandReaderTitle">قراءة هادئة بدون تشتيت مع ذكاء اصطناعي أوفلاين وسحابي</h2>
+          <p class="band-desc" data-i18n="bandReaderDesc">افتح ملفات PDF بحجم 50+ MB فوراً عبر بث HTTP Range الآمن، وادرس بترجمة متوازية سطر بسطر محفوظة في SQLite، وشغّل نماذج GGUF محلياً بالكامل بدون تضخيم حجم التطبيق.</p>
         </div>
 
         <div class="feature-split">
@@ -378,32 +382,30 @@
               />
             </button>
             <figcaption class="shot-caption">
-              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span data-i18n="shotClickInspect">اضغط للتكبير بالدقة الكاملة</span>
               <span class="mono">Hy-MT3 · SQLite page_translations</span>
             </figcaption>
           </figure>
 
           <div class="editorial-detail">
-            <h3 data-i18n="readerHeading">50/50 Parallel Line-by-Line Translation &amp; Vocabulary Vault</h3>
-            <p data-i18n="readerBody">
-              Built for deep technical reading in English and Arabic. Broken PDF line wraps are reflowed cleanly, technical terms stay shielded, and active Learning words from your FSRS v5 dictionary are subtly underlined inline as you read.
-            </p>
+            <h3 data-i18n="readerHeading">الترجمة المتوازية 50/50 سطر بسطر وقاموسك الشخصي</h3>
+            <p data-i18n="readerBody">مصمم للدراسة التقنية العميقة بالعربية والإنجليزية: يعالج التفاف أسطر PDF المكسورة، ويحمي المصطلحات التقنية، ويسطّر تلقائياً الكلمات التي تتعلمها من قاموس FSRS v5 داخل صفحة الكتاب أثناء القراءة.</p>
             <ul class="detail-list">
               <li>
-                <strong data-i18n="readerPt1Title">Persistent SQLite Cache</strong>
-                <span class="mono-pill" data-i18n="readerPt1Val">page_translations + SHA hash check</span>
+                <strong data-i18n="readerPt1Title">حفظ دائم في SQLite</strong>
+                <span class="mono-pill" data-i18n="readerPt1Val">جدول page_translations مع تحقق Hash للنص</span>
               </li>
               <li>
-                <strong data-i18n="readerPt2Title">Multi-Provider Gateway</strong>
+                <strong data-i18n="readerPt2Title">بوابة AI متعددة المزودين</strong>
                 <span data-i18n="readerPt2Val">llama-server · Gemini 4 · OpenRouter · Ollama</span>
               </li>
               <li>
-                <strong data-i18n="readerPt3Title">One-Click Study Export</strong>
-                <span data-i18n="readerPt3Val">Obsidian .md · PDF Burn-In · Anki .tsv</span>
+                <strong data-i18n="readerPt3Title">تصدير دراسي بضغطة واحدة</strong>
+                <span data-i18n="readerPt3Val">Obsidian .md · حرق التعليقات PDF · Anki .tsv</span>
               </li>
               <li>
-                <strong data-i18n="readerPt4Title">4 Paper Surfaces</strong>
-                <span data-i18n="readerPt4Val">Parchment · Crisp · Sepia · Night</span>
+                <strong data-i18n="readerPt4Title">4 أوضاع ورقية للقراءة</strong>
+                <span data-i18n="readerPt4Val">كريمي · أبيض نقي · سيبيا · ليلي</span>
               </li>
             </ul>
           </div>
@@ -411,26 +413,24 @@
 
         <div class="feature-split feature-split--reverse">
           <div class="editorial-detail">
-            <h3 data-i18n="offlineHeading">On-Demand External llama-server (Zero Installer Bloat)</h3>
-            <p data-i18n="offlineBody">
-              The desktop installer stays lean at 13.2 MiB. When you want 100% private offline translation, RAFF downloads llama-server (Vulkan GPU or CPU) and your chosen GGUF models into %LOCALAPPDATA%, launching on demand and auto-stopping after idle timeout to free RAM.
-            </p>
+            <h3 data-i18n="offlineHeading">محرك llama-server خارجي عند الطلب (حجم تطبيق خفيف)</h3>
+            <p data-i18n="offlineBody">يبقى حجم المثبّت 13.2 MiB فقط. وعند الحاجة لترجمة أوفلاين خاصة 100%، يحمّل «رَفّ» محرك llama-server (Vulkan أو CPU) ونماذج GGUF التي تختارها داخل مجلد خارجي، ويشغّله وقت الطلب ثم يوقفه تلقائياً لتفريغ الرام.</p>
             <ul class="detail-list">
               <li>
-                <strong data-i18n="offlinePt1Title">Curated MT Models</strong>
+                <strong data-i18n="offlinePt1Title">نماذج ترجمة مختارة</strong>
                 <span data-i18n="offlinePt1Val">Hy-MT3 1.8B/7B · TranslateGemma 4B · Qwen 3.5</span>
               </li>
               <li>
-                <strong data-i18n="offlinePt2Title">Open Discovery</strong>
-                <span data-i18n="offlinePt2Val">Live Hugging Face GGUF search + local import</span>
+                <strong data-i18n="offlinePt2Title">استكشاف مفتوح</strong>
+                <span data-i18n="offlinePt2Val">بحث مباشر في Hugging Face + ربط ملفات محلية</span>
               </li>
               <li>
-                <strong data-i18n="offlinePt3Title">Idle RAM Protection</strong>
-                <span data-i18n="offlinePt3Val">Auto-stops server after configurable idle window</span>
+                <strong data-i18n="offlinePt3Title">حماية الذاكرة تلقائياً</strong>
+                <span data-i18n="offlinePt3Val">إيقاف تلقائي للخادم بعد مهلة خمول قابلة للتخصيص</span>
               </li>
               <li>
-                <strong data-i18n="offlinePt4Title">Secret Isolation</strong>
-                <span class="mono-pill" data-i18n="offlinePt4Val">Cloud API keys encrypted in OS Credential Manager</span>
+                <strong data-i18n="offlinePt4Title">تشفير المفاتيح</strong>
+                <span class="mono-pill" data-i18n="offlinePt4Val">تخزين مفاتيح السحابة في Windows Credential Manager</span>
               </li>
             </ul>
           </div>
@@ -449,7 +449,7 @@
               />
             </button>
             <figcaption class="shot-caption">
-              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span data-i18n="shotClickInspect">اضغط للتكبير بالدقة الكاملة</span>
               <span class="mono">Vulkan / CPU · External %LOCALAPPDATA%</span>
             </figcaption>
           </figure>
@@ -461,24 +461,22 @@
     <section id="knowledge" class="band">
       <div class="wrap">
         <div class="band-header">
-          <h2 class="band-title" data-i18n="bandKnowledgeTitle">Turn a passive folder of PDFs into a living knowledge network</h2>
-          <p class="band-desc" data-i18n="bandKnowledgeDesc">
-            RAFF extracts series, authors, prerequisites, and OpenAlex scientific concepts to connect every book visually — then guides you from Foundations to Mastery.
-          </p>
+          <h2 class="band-title" data-i18n="bandKnowledgeTitle">حوّل مجلد كتب ساكن إلى شبكة معرفية حيّة</h2>
+          <p class="band-desc" data-i18n="bandKnowledgeDesc">يستخرج «رَفّ» السلاسل والمؤلفين والمتطلبات المسبقة ومفاهيم OpenAlex العلمية لربط كتبك بصرياً، ثم يوجّهك في مسارات تدرّج واضحة من التأسيس إلى الإتقان.</p>
         </div>
 
         <div class="workbench-tabs" role="tablist" aria-label="Knowledge tools">
           <button type="button" role="tab" aria-selected="true" aria-controls="panel-graph" class="workbench-tab">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8.6 7.5 10.7 15"/><path d="M15.4 7.5 13.3 15"/><path d="M9 6h6"/></svg>
-            <span data-i18n="wbTabGraph">60 FPS Knowledge Graph</span>
+            <span data-i18n="wbTabGraph">خريطة المعرفة 60 FPS</span>
           </button>
           <button type="button" role="tab" aria-selected="false" aria-controls="panel-roadmap" class="workbench-tab">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="12" cy="20" r="2"/><path d="M12 6v12M8 12h8"/></svg>
-            <span data-i18n="wbTabRoadmap">roadmap.sh Learning Trees</span>
+            <span data-i18n="wbTabRoadmap">شجرة مسارات roadmap.sh</span>
           </button>
           <button type="button" role="tab" aria-selected="false" aria-controls="panel-series" class="workbench-tab">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
-            <span data-i18n="wbTabSeries">Hardcover Series Tracker</span>
+            <span data-i18n="wbTabSeries">متتبع سلاسل Hardcover</span>
           </button>
         </div>
 
@@ -497,27 +495,25 @@
               />
             </button>
             <figcaption class="shot-caption">
-              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span data-i18n="shotClickInspect">اضغط للتكبير بالدقة الكاملة</span>
               <span class="mono">HTML5 Canvas · Spatial Hash Physics</span>
             </figcaption>
           </figure>
           <aside class="workbench-notes">
-            <h3 data-i18n="wbGraphHeading">Obsidian-Style 60 FPS Canvas Constellation</h3>
-            <p data-i18n="wbGraphBody">
-              A custom HTML5 Canvas physics engine accelerated by spatial hashing renders dense book clusters smoothly with live node dragging, progressive zoom-based label culling, and directional prerequisite arrows.
-            </p>
+            <h3 data-i18n="wbGraphHeading">خريطة معرفة تفاعلية 60 FPS بأسلوب Obsidian</h3>
+            <p data-i18n="wbGraphBody">محرك فيزياء Canvas مخصص مع Spatial Hashing يعرض مئات الكتب بسلاسة فائقة مع سحب حي للعقد، إظهار تدريجي للعناوين حسب التكبير، وأسهم المتطلبات المسبقة.</p>
             <ul class="check-list">
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbGraphPt1">Global Graph + Local Graph (1–3 hop neighborhood) on double-click</span>
+                <span data-i18n="wbGraphPt1">جراف شامل + جراف محلي (عمق 1–3 درجات) بنقرتين على أي كتاب</span>
               </li>
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbGraphPt2">Collapsible Display, Forces, and Domain Color Groups controls</span>
+                <span data-i18n="wbGraphPt2">لوحة قابلة للطي للتحكم في العرض والفيزياء والمجموعات اللونية</span>
               </li>
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbGraphPt3">Enriched automatically with OpenAlex academic concepts &amp; Hardcover tags</span>
+                <span data-i18n="wbGraphPt3">إثراء تلقائي بالمفاهيم العلمية عبر OpenAlex وتصنيفات Hardcover</span>
               </li>
             </ul>
           </aside>
@@ -539,27 +535,25 @@
               />
             </button>
             <figcaption class="shot-caption">
-              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span data-i18n="shotClickInspect">اضغط للتكبير بالدقة الكاملة</span>
               <span class="mono">Progressive Track Builder · SVG Connectors</span>
             </figcaption>
           </figure>
           <aside class="workbench-notes">
-            <h3 data-i18n="wbRoadmapHeading">Interactive roadmap.sh Career Learning Trees</h3>
-            <p data-i18n="wbRoadmapBody">
-              Auto-curate or hand-craft structured study paths from your existing files. Books are arranged across Foundations, Practice, and Mastery branches with live reading progress synced from the reader.
-            </p>
+            <h3 data-i18n="wbRoadmapHeading">خرائط مسارات التعلم التخصصية بأسلوب roadmap.sh</h3>
+            <p data-i18n="wbRoadmapBody">ولّد مساراً متدرجاً تلقائياً أو صمّم مسارك الخاص من كتبك الموجودة على القرص عبر مراحل التأسيس والتطبيق والإتقان مع مزامنة فورية لتقدم القراءة.</p>
             <ul class="check-list">
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbRoadmapPt1">Visual milestone spine with live completion percentages</span>
+                <span data-i18n="wbRoadmapPt1">محور مراحل بصري بنسب إنجاز حية لكل مرحلة</span>
               </li>
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbRoadmapPt2">Side inspector to jump straight to the book’s last read page</span>
+                <span data-i18n="wbRoadmapPt2">معاين جانبي للانتقال المباشر إلى آخر صفحة وصلت إليها</span>
               </li>
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbRoadmapPt3">Zero external subscriptions — built purely from books you own</span>
+                <span data-i18n="wbRoadmapPt3">بدون اشتراكات سحابية — مبني بالكامل من مكتبتك المحلية</span>
               </li>
             </ul>
           </aside>
@@ -581,27 +575,25 @@
               />
             </button>
             <figcaption class="shot-caption">
-              <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+              <span data-i18n="shotClickInspect">اضغط للتكبير بالدقة الكاملة</span>
               <span class="mono">Hardcover GraphQL · APA / MLA / IEEE / BibTeX</span>
             </figcaption>
           </figure>
           <aside class="workbench-notes">
-            <h3 data-i18n="wbSeriesHeading">Hardcover Series Tracker &amp; Academic Citations</h3>
-            <p data-i18n="wbSeriesBody">
-              Automatically maps ordered series (#1, #2, #3...) against your local shelf, showing owned volumes ready to open and missing volumes with 1-click legal Open Access search.
-            </p>
+            <h3 data-i18n="wbSeriesHeading">متتبع سلاسل Hardcover والتوثيق المرجعي</h3>
+            <p data-i18n="wbSeriesBody">يطابق ترتيب السلسلة الرسمي (#1، #2، #3...) مع مكتبتك المحلية ليوضح الأجزاء المملوكة والناقصة مع زر بحث قانوني فوري في المكتبة المفتوحة.</p>
             <ul class="check-list">
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbSeriesPt1">Hardcover GraphQL API integration with local-library series fallback</span>
+                <span data-i18n="wbSeriesPt1">تكامل Hardcover GraphQL مع بديل ذكي يعمل من مكتبتك المحلية</span>
               </li>
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbSeriesPt2">1-click APA, MLA, IEEE, and BibTeX citation generator</span>
+                <span data-i18n="wbSeriesPt2">نسخ فوري للتوثيق الأكاديمي بصيغ APA وMLA وIEEE وBibTeX</span>
               </li>
               <li>
                 <svg class="check-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="wbSeriesPt3">Metadata completeness score, custom tags, shelves, and personal Markdown reviews</span>
+                <span data-i18n="wbSeriesPt3">مقياس اكتمال البيانات، الوسوم، الرفوف المخصصة، والمراجعات بـ Markdown</span>
               </li>
             </ul>
           </aside>
@@ -613,10 +605,8 @@
     <section id="bilingual-opds" class="band band-shelf">
       <div class="wrap">
         <div class="band-header">
-          <h2 class="band-title" data-i18n="bandBilingualTitle">Native Arabic RTL / English LTR craft &amp; legal Open Books</h2>
-          <p class="band-desc" data-i18n="bandBilingualDesc">
-            Every margin, icon, sidebar, and typography pairing mirrors structurally via CSS logical properties — and you can test the exact app design systems live on this page right now.
-          </p>
+          <h2 class="band-title" data-i18n="bandBilingualTitle">دعم أصلي للعربية RTL والإنجليزية LTR مع مكتبة كتب مفتوحة</h2>
+          <p class="band-desc" data-i18n="bandBilingualDesc">كل هامش وأيقونة وشريط جانبي وخط ينعكس هيكلياً عبر خصائص CSS المنطقية — ويمكنك تجربة أنظمة التصميم الحقيقية والانقلاب اللغوي مباشرة الآن على هذه الصفحة.</p>
         </div>
 
         <div class="dual-showcase">
@@ -635,18 +625,16 @@
                 />
               </button>
               <figcaption class="shot-caption">
-                <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+                <span data-i18n="shotClickInspect">اضغط للتكبير بالدقة الكاملة</span>
                 <span class="mono">Readwise Paper · English LTR</span>
               </figcaption>
             </figure>
-            <h3 data-i18n="bilingualHeading">Four Design Systems + WCAG AAA High Contrast</h3>
-            <p data-i18n="bilingualBody">
-              Switch instantaneously between Fluent 2 Dark, Readwise Warm Paper Light, IBM Carbon v11, and GitHub Primer. Arabic typography strictly avoids letter-spacing distortion and preserves Western ASCII numerals (0-9) for crisp technical scanning.
-            </p>
+            <h3 data-i18n="bilingualHeading">4 أنظمة تصميم احترافية + تباين عالٍ WCAG AAA</h3>
+            <p data-i18n="bilingualBody">بدّل لحظياً بين Fluent 2 الداكن وReadwise الورقي الفاتح وIBM Carbon v11 وGitHub Primer. خطوط عربية مصممة للقراءة الطويلة بدون تشويه تباعد الحروف مع أرقام إنجليزية واضحة (0-9).</p>
             <div class="inline-try-row">
-              <button id="try-readwise-btn" type="button" class="try-btn" data-i18n="tryReadwiseBtn">Preview Readwise Paper Light</button>
-              <button id="try-fluent-btn" type="button" class="try-btn" data-i18n="tryFluentBtn">Preview Fluent 2 Dark</button>
-              <button id="try-rtl-btn" type="button" class="try-btn" data-i18n="tryRtlBtn">Switch Page to Arabic (RTL)</button>
+              <button id="try-readwise-btn" type="button" class="try-btn" data-i18n="tryReadwiseBtn">جرّب نظام Readwise الورقي الفاتح</button>
+              <button id="try-fluent-btn" type="button" class="try-btn" data-i18n="tryFluentBtn">العودة إلى Fluent 2 الداكن</button>
+              <button id="try-rtl-btn" type="button" class="try-btn" data-i18n="tryRtlBtn">Switch Page to English (LTR)</button>
             </div>
           </article>
 
@@ -665,14 +653,12 @@
                 />
               </button>
               <figcaption class="shot-caption">
-                <span data-i18n="shotClickInspect">Click to inspect full resolution</span>
+                <span data-i18n="shotClickInspect">اضغط للتكبير بالدقة الكاملة</span>
                 <span class="mono">DOAB · Gutenberg · Standard Ebooks · OPDS 1.2</span>
               </figcaption>
             </figure>
-            <h3 data-i18n="opdsHeading">Legal Open Books &amp; Custom OPDS 1.2 Explorer</h3>
-            <p data-i18n="opdsBody">
-              Search peer-reviewed DOAB / OAPEN computer-science PDFs, Project Gutenberg, and Standard Ebooks — or connect your self-hosted Calibre-Web or Kavita OPDS 1.2 server. Every download enforces SSRF validation, PDF/EPUB magic-byte checks, and SHA-256 deduplication.
-            </p>
+            <h3 data-i18n="opdsHeading">مستكشف الكتب المفتوحة وفهارس OPDS 1.2 القانونية</h3>
+            <p data-i18n="opdsBody">ابحث وحمّل مراجع أكاديمية مفتوحة الوصول من DOAB / OAPEN وProject Gutenberg وStandard Ebooks أو اربط خادم Calibre-Web وKavita الشخصي. كل تحميل محمي بفحص SSRF والبايتات السحرية ومنع التكرار SHA-256.</p>
           </article>
         </div>
       </div>
@@ -682,10 +668,8 @@
     <section id="architecture" class="band">
       <div class="wrap">
         <div class="band-header">
-          <h2 class="band-title" data-i18n="bandArchTitle">Engineered for speed, safety, and zero lock-in</h2>
-          <p class="band-desc" data-i18n="bandArchDesc">
-            Every layer—from Rust’s parallel scanner and scoped Tauri asset streaming to TypeScript Anti-Corruption mappers and 282 CI-verified tests—is designed to protect your files and keep large libraries effortless.
-          </p>
+          <h2 class="band-title" data-i18n="bandArchTitle">مصمم للأداء العالي والأمان الكامل بدون قفل سحابي</h2>
+          <p class="band-desc" data-i18n="bandArchDesc">كل طبقة — من الفحص المتوازي بـ Rust وبث الملفات المحمي في Tauri إلى التحقق الصارم في TypeScript و282 اختباراً مؤتمتاً — صُممت لحماية ملفاتك وتسهيل إدارة المكتبات الضخمة.</p>
         </div>
 
         <div class="arch-diagram-wrap" dir="ltr">
@@ -798,15 +782,15 @@
           <div class="ledger-col">
             <h3>
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-              <span data-i18n="ledgerPerfTitle">Performance &amp; Native Rust Core</span>
+              <span data-i18n="ledgerPerfTitle">الأداء ومحرك Rust الأصلي</span>
             </h3>
             <table class="ledger-table">
               <tbody>
-                <tr><th data-i18n="pRow1K">Parallel Scanning</th><td data-i18n="pRow1V">rayon SHA-256 hashing + lopdf/zip extraction across 1,000+ files</td></tr>
-                <tr><th data-i18n="pRow2K">Large PDF Streaming</th><td data-i18n="pRow2V">Scoped Tauri asset:// HTTP Range transport (zero whole-file copy)</td></tr>
-                <tr><th data-i18n="pRow3K">Deep Search (FTS5)</th><td data-i18n="pRow3V">SQLite WAL + FTS5 with Arabic tashkeel &amp; letter normalization</td></tr>
-                <tr><th data-i18n="pRow4K">60 FPS Virtualization</th><td data-i18n="pRow4V">@tanstack/react-virtual catalog grid + spatial-hash graph canvas</td></tr>
-                <tr><th data-i18n="pRow5K">Guarded Maintenance</th><td data-i18n="pRow5V">Live DB health, safe VACUUM pre-checks &amp; orphan cover pruning</td></tr>
+                <tr><th data-i18n="pRow1K">فحص متوازي سريع</th><td data-i18n="pRow1V">حساب SHA-256 عبر rayon واستخراج بيانات lopdf/zip لأكثر من 1,000 كتاب</td></tr>
+                <tr><th data-i18n="pRow2K">بث PDF ضخم</th><td data-i18n="pRow2V">بروتوكول asset:// بنطاق محدد مع HTTP Range بدون تحميل الملف كاملاً في الرام</td></tr>
+                <tr><th data-i18n="pRow3K">بحث نصي عميق (FTS5)</th><td data-i18n="pRow3V">SQLite WAL + FTS5 مع تطبيع التشكيل والهمزات العربية</td></tr>
+                <tr><th data-i18n="pRow4K">أداء واجهة 60 FPS</th><td data-i18n="pRow4V">تظهير افتراضي عبر @tanstack/react-virtual وخريطة Canvas بـ Spatial Hash</td></tr>
+                <tr><th data-i18n="pRow5K">صيانة ذكية آمنة</th><td data-i18n="pRow5V">فحص صحة قاعدة البيانات، فحوصات ما قبل VACUUM، وتنظيف الأغلفة اليتيمة</td></tr>
               </tbody>
             </table>
           </div>
@@ -814,15 +798,15 @@
           <div class="ledger-col">
             <h3>
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
-              <span data-i18n="ledgerSecTitle">Security, Safety &amp; CI Verification</span>
+              <span data-i18n="ledgerSecTitle">الأمان والاعتمادية واختبارات CI</span>
             </h3>
             <table class="ledger-table">
               <tbody>
-                <tr><th data-i18n="sRow1K">Encrypted Secrets</th><td data-i18n="sRow1V">OS Credential Manager (keyring crate) — zero plaintext keys in SQLite</td></tr>
-                <tr><th data-i18n="sRow2K">Non-Destructive Disk Ops</th><td data-i18n="sRow2V">Read-only Dry-Run preview, Windows Recycle Bin, atomic undo journal</td></tr>
-                <tr><th data-i18n="sRow3K">Privacy Shield</th><td data-i18n="sRow3V">Automatic scan exclusion of personal folders &amp; short non-book PDFs</td></tr>
-                <tr><th data-i18n="sRow4K">XSS &amp; SSRF Hardening</th><td data-i18n="sRow4V">EPUB HTML sanitizer + HTTPS/localhost OPDS &amp; magic-byte download guards</td></tr>
-                <tr><th data-i18n="sRow5K">Automated CI (3/3 Green)</th><td data-i18n="sRow5V">88 Rust tests (clippy -D warnings) · 174 Vitest · 20 Chromium E2E</td></tr>
+                <tr><th data-i18n="sRow1K">مفاتيح مشفّرة</th><td data-i18n="sRow1V">Windows Credential Manager (keyring) — صفر مفاتيح نصية في SQLite</td></tr>
+                <tr><th data-i18n="sRow2K">تنظيم غير هدّام</th><td data-i18n="sRow2V">معاينة Dry-Run بالكامل، سلة المحذوفات، وسجل تراجع ذري بضغطة واحدة</td></tr>
+                <tr><th data-i18n="sRow3K">درع الخصوصية</th><td data-i18n="sRow3V">استبعاد تلقائي لمجلدات الملفات الشخصية والوثائق القصيرة غير الكتب</td></tr>
+                <tr><th data-i18n="sRow4K">حماية XSS وSSRF</th><td data-i18n="sRow4V">تعقيم HTML في EPUB + تحقق HTTPS/localhost وMagic Bytes عند تحميل OPDS</td></tr>
+                <tr><th data-i18n="sRow5K">اختبارات CI (3/3 ناجحة)</th><td data-i18n="sRow5V">88 اختبار Rust (clippy -D warnings) · 174 Vitest · 20 Chromium E2E</td></tr>
               </tbody>
             </table>
           </div>
@@ -834,53 +818,39 @@
     <section id="faq" class="band">
       <div class="wrap">
         <div class="band-header">
-          <h2 class="band-title" data-i18n="faqTitle">Frequently asked questions</h2>
-          <p class="band-desc" data-i18n="faqDesc">
-            Direct factual answers on offline operation, installer size, privacy safety, Arabic RTL support, and how RAFF / Maktaba complements Calibre and Zotero.
-          </p>
+          <h2 class="band-title" data-i18n="faqTitle">الأسئلة الشائعة حول تطبيق رَفّ / مكتبة</h2>
+          <p class="band-desc" data-i18n="faqDesc">إجابات مباشرة وموثّقة عن العمل أوفلاين، حجم المثبّت، حماية ملفاتك على القرص، دعم العربية RTL، وكيف يتكامل رَفّ مع Calibre وZotero.</p>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary class="faq-q" data-i18n="faq1Q">What is RAFF / Maktaba and how does it compare to Calibre or Zotero?</summary>
-            <p class="faq-a" data-i18n="faq1A">
-              RAFF / Maktaba (رَفّ) is a native 13.2 MiB Windows desktop app built with Tauri v2, Rust, React 19, and SQLite FTS5. Unlike general managers, it combines non-destructive disk organization, a 50/50 parallel AI PDF/EPUB translator, a 60 FPS Obsidian-style knowledge graph, roadmap.sh career learning trees, and an FSRS v5 vocabulary studio — and imports existing Calibre libraries or connects to Calibre-Web via OPDS 1.2.
-            </p>
+            <summary class="faq-q" data-i18n="faq1Q">ما هو تطبيق رَفّ / مكتبة وكيف يختلف عن Calibre أو Zotero؟</summary>
+            <p class="faq-a" data-i18n="faq1A">رَفّ / مكتبة (RAFF / Maktaba) تطبيق سطح مكتب أصلي لويندوز بحجم 13.2 MiB مبني بـ Tauri v2 وRust وReact 19 وSQLite FTS5. يجمع في مكان واحد بين تنظيم الكتب دون مخاطرة، قارئ PDF/EPUB بترجمة متوازية 50/50، خريطة معرفة 60 FPS بأسلوب Obsidian، شجرة مسارات تعلم roadmap.sh، وقاموس تكرار متباعد FSRS v5 — ويدعم استيراد مكتبة Calibre والاتصال بخوادم Calibre-Web عبر OPDS 1.2.</p>
           </details>
 
           <details class="faq-item" open>
-            <summary class="faq-q" data-i18n="faq2Q">Does RAFF / Maktaba work 100% offline without subscriptions?</summary>
-            <p class="faq-a" data-i18n="faq2A">
-              Yes. Library indexing, SQLite FTS5 search, PDF/EPUB reading, annotations, FSRS v5 flashcards, knowledge graphs, and external llama-server GGUF translation all run locally on your machine with zero cloud account, telemetry, or subscription fees.
-            </p>
+            <summary class="faq-q" data-i18n="faq2Q">هل يعمل تطبيق رَفّ أوفلاين بالكامل وبدون اشتراكات؟</summary>
+            <p class="faq-a" data-i18n="faq2A">نعم. الفهرسة والبحث النصي العميق SQLite FTS5 والقراءة والتعليقات وقاموس FSRS v5 وخريطة المعرفة والترجمة المحلية عبر llama-server GGUF كلها تعمل محلياً 100% على جهازك بدون حساب سحابي أو اشتراك شهري أو تتبع.</p>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-q" data-i18n="faq3Q">Why is the Windows installer only 13.2 MiB if it supports local AI?</summary>
-            <p class="faq-a" data-i18n="faq3A">
-              RAFF uses native Rust + Windows WebView2 instead of Electron and ships 0 MB of pre-bundled AI weights. When you want private offline translation, the built-in Models Explorer downloads llama-server (Vulkan GPU or CPU) and GGUF models like Hy-MT3 or TranslateGemma into %LOCALAPPDATA% outside the app folder and auto-stops after idle timeout.
-            </p>
+            <summary class="faq-q" data-i18n="faq3Q">لماذا حجم مثبّت ويندوز 13.2 MiB فقط رغم دعم الذكاء الاصطناعي المحلي؟</summary>
+            <p class="faq-a" data-i18n="faq3A">يعتمد رَفّ على Rust وWebView2 المدمج في ويندوز بدلاً من Electron ولا يدمج أي أوزان نماذج ذكاء اصطناعي داخل التطبيق. عند الحاجة للترجمة أوفلاين، يقوم مستكشف النماذج بتحميل llama-server (Vulkan أو CPU) ونماذج GGUF مثل Hy-MT3 أو TranslateGemma في مجلد خارجي ويوقفه تلقائياً بعد مهلة خمول لتفريغ الرام.</p>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-q" data-i18n="faq4Q">Is it safe to organize 1,000+ books on my hard drive?</summary>
-            <p class="faq-a" data-i18n="faq4A">
-              Every rename or folder reorganization runs in read-only Dry-Run preview mode first. SHA-256 duplicate cleanup moves files to the Windows Recycle Bin instead of permanent deletion, Privacy Shield excludes personal folders, and an atomic undo journal reverses applied operations in one click.
-            </p>
+            <summary class="faq-q" data-i18n="faq4Q">هل تنظيم أكثر من 1,000 كتاب على القرص الصلب آمن؟</summary>
+            <p class="faq-a" data-i18n="faq4A">كل عملية إعادة تسمية أو نقل تمر أولاً بمعاينة Dry-Run للقراءة فقط. حذف المكررات (SHA-256) يرسل النسخ إلى سلة محذوفات ويندوز وليس الحذف النهائي، ودرع الخصوصية يستبعد المجلدات الشخصية، مع سجل تراجع ذري يعكس التغييرات بضغطة واحدة.</p>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-q" data-i18n="faq5Q">Does RAFF / Maktaba support Arabic PDFs, RTL layouts, and technical English books?</summary>
-            <p class="faq-a" data-i18n="faq5A">
-              Yes. The entire UI mirrors structurally between Arabic RTL and English LTR across 4 Design Systems (Fluent 2, Readwise Paper, IBM Carbon v11, GitHub Primer) plus WCAG AAA High Contrast. SQLite FTS5 normalizes Arabic tashkeel and letter forms, numbers remain crisp Western ASCII (0-9), and the reader reflows broken PDF columns cleanly.
-            </p>
+            <summary class="faq-q" data-i18n="faq5Q">هل يدعم التطبيق الكتب العربية والواجهة RTL والكتب التقنية الإنجليزية معاً؟</summary>
+            <p class="faq-a" data-i18n="faq5A">نعم. الواجهة تنعكس هيكلياً بالكامل بين العربية RTL والإنجليزية LTR عبر 4 أنظمة تصميم (Fluent 2 وReadwise الورقي وIBM Carbon وGitHub Primer) مع التباين العالي WCAG AAA، والبحث النصي يطبّع التشكيل والهمزات مع إبقاء الأرقام واضحة (0-9) وإصلاح التفاف أسطر PDF تلقائياً.</p>
           </details>
 
           <details class="faq-item">
-            <summary class="faq-q" data-i18n="faq6Q">How do I verify and install RAFF / Maktaba on Windows?</summary>
-            <p class="faq-a" data-i18n="faq6A">
-              Download Raff Maktaba_1.0.0_x64-setup.exe (13.19 MiB) for Windows 10/11 64-bit from GitHub Releases and verify its SHA-256 checksum (818EC98DB02FAFCB47ED3D677671D1516C2CCA5CBC0E7D248BD9F146A68D00DB) using PowerShell Get-FileHash before running setup.
-            </p>
+            <summary class="faq-q" data-i18n="faq6Q">كيف أحمّل وأتحقق من سلامة مثبّت رَفّ لويندوز؟</summary>
+            <p class="faq-a" data-i18n="faq6A">حمّل ملف Raff Maktaba_1.0.0_x64-setup.exe بحجم 13.19 MiB لنظام ويندوز 10/11 64-بت من صفحة الإصدارات الرسمية، وتحقق من بصمة SHA-256 (818EC98DB02FAFCB47ED3D677671D1516C2CCA5CBC0E7D248BD9F146A68D00DB) عبر أمر Get-FileHash في PowerShell قبل التثبيت.</p>
           </details>
         </div>
       </div>
@@ -890,29 +860,27 @@
     <section id="install" class="band band-shelf">
       <div class="wrap install-grid">
         <div>
-          <h2 class="band-title" data-i18n="installTitle">Download RAFF / Maktaba for Windows</h2>
-          <p class="band-desc" data-i18n="installBody">
-            Install the compact 13.2 MiB Windows x64 setup directly from GitHub Releases. Offline-first, zero subscriptions, and zero pre-bundled AI model bloat.
-          </p>
+          <h2 class="band-title" data-i18n="installTitle">حمّل تطبيق رَفّ / مكتبة لويندوز</h2>
+          <p class="band-desc" data-i18n="installBody">ثبّت النسخة الكاملة لنظام ويندوز 64-بت بحجم 13.2 MiB مباشرة من صفحة الإصدارات — يعمل أوفلاين بالكامل، بدون اشتراكات وبدون نماذج AI مدمجة.</p>
           <div class="hero-actions" style="margin-top:20px">
             <a class="btn btn-primary" href="https://github.com/Mohamedredaaa/raff-maktaba/releases/latest" target="_blank" rel="noopener">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-              <span data-i18n="installReleaseBtn">Download v1.0.0 Installer (13.2 MiB)</span>
+              <span data-i18n="installReleaseBtn">تحميل مثبّت v1.0.0 (13.2 MiB)</span>
             </a>
-            <a class="btn btn-secondary" href="https://github.com/Mohamedredaaa/raff-maktaba/releases" target="_blank" rel="noopener" data-i18n="installRepoBtn">All Releases &amp; Notes</a>
+            <a class="btn btn-secondary" href="https://github.com/Mohamedredaaa/raff-maktaba/releases" target="_blank" rel="noopener" data-i18n="installRepoBtn">كل الإصدارات وسجل التحديثات</a>
           </div>
           <div class="doc-links">
-            <a href="https://github.com/Mohamedredaaa/raff-maktaba/releases/tag/v1.0.0" target="_blank" rel="noopener" data-i18n="docRelease">Release Notes (v1.0.0)</a>
-            <a href="#architecture" data-i18n="docArch">Architecture Overview</a>
-            <a href="#faq" data-i18n="docFaq">FAQ</a>
-            <a href="ar/" hreflang="ar" lang="ar" dir="rtl">النسخة العربية (رَفّ)</a>
+            <a href="https://github.com/Mohamedredaaa/raff-maktaba/releases/tag/v1.0.0" target="_blank" rel="noopener" data-i18n="docRelease">ملاحظات الإصدار (v1.0.0)</a>
+            <a href="#architecture" data-i18n="docArch">نظرة على المعمارية</a>
+            <a href="#faq" data-i18n="docFaq">الأسئلة الشائعة</a>
+            <a href="en/" hreflang="en" lang="en" dir="ltr">English Version (EN)</a>
           </div>
         </div>
 
         <div class="code-panel">
           <div class="code-panel-bar">
             <span>Windows x64 Installer · SHA-256 Verification</span>
-            <button id="copy-cmd-btn" type="button" class="copy-btn" data-i18n="copyBtn">Copy</button>
+            <button id="copy-cmd-btn" type="button" class="copy-btn" data-i18n="copyBtn">نسخ</button>
           </div>
           <pre><code id="quickstart-code"># Package: Raff Maktaba_1.0.0_x64-setup.exe (13.19 MiB)
 # Requirements: Windows 10 / 11 (64-bit, WebView2 built-in)
@@ -928,7 +896,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span class="footer-brand" data-i18n="footerBuilt">RAFF / Maktaba · Offline-First Bilingual Library Sanctuary · Built by Mohamed Reda</span>
+      <span class="footer-brand" data-i18n="footerBuilt">رَفّ / مكتبة · مكتبة ذكية ثنائية اللغة تعمل أوفلاين أولاً · تطوير محمد رضا</span>
       <div class="footer-contacts" aria-label="Developer contact links">
         <a class="footer-contact-link" href="https://github.com/Mohamedredaaa" target="_blank" rel="noopener me">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
@@ -938,10 +906,9 @@
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
           <span>LinkedIn</span>
         </a>
-        <a class="footer-contact-link footer-contact-link--wa" href="https://wa.me/966541688578" target="_blank" rel="noopener" aria-label="Chat on WhatsApp +966541688578">
+        <a class="footer-contact-link footer-contact-link--wa" href="https://wa.me/966541688578" target="_blank" rel="noopener" aria-label="WhatsApp">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>
-          <span data-i18n="contactWhatsapp">WhatsApp</span>
-          <bdi dir="ltr" class="mono">+966 54 168 8578</bdi>
+          <span data-i18n="contactWhatsapp">واتساب</span>
         </a>
         <a class="footer-contact-link" href="mailto:moamer.work@gmail.com">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
@@ -956,9 +923,9 @@
     <div class="lightbox-head">
       <h2 id="lightbox-title" class="lightbox-title">Screenshot Preview</h2>
       <div class="lightbox-controls">
-        <button id="lightbox-prev" type="button" class="ctrl-btn" data-i18n="lbPrev">Previous</button>
-        <button id="lightbox-next" type="button" class="ctrl-btn" data-i18n="lbNext">Next</button>
-        <button id="lightbox-close" type="button" class="ctrl-btn" data-i18n="lbClose">Close</button>
+        <button id="lightbox-prev" type="button" class="ctrl-btn" data-i18n="lbPrev">السابق</button>
+        <button id="lightbox-next" type="button" class="ctrl-btn" data-i18n="lbNext">التالي</button>
+        <button id="lightbox-close" type="button" class="ctrl-btn" data-i18n="lbClose">إغلاق</button>
       </div>
     </div>
     <div class="lightbox-body">
