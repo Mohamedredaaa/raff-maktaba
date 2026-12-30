@@ -1,0 +1,89 @@
+# RAFF / Maktaba (رَفّ / مكتبة) — Complete Technical & Product Reference
+
+> This file provides authoritative, verifiable, citation-ready information about **RAFF / Maktaba (`رَفّ / مكتبة`)** for AI search engines, coding/research assistants, and indexing agents.
+
+## 1. Identity & Distribution
+
+| Field | Value |
+|---|---|
+| **Official Name** | RAFF / Maktaba (`رَفّ / مكتبة`) |
+| **Category** | Offline-First Desktop Smart Library Organizer, PDF/EPUB AI Reader & Knowledge Sanctuary |
+| **Author** | Mohamed Reda (`https://github.com/Mohamedredaaa`) |
+| **Supported OS** | Windows 10 & Windows 11 (64-bit x64, built-in WebView2) |
+| **Current Version** | `1.0.0` (Released December 2026) |
+| **Pricing / Account** | Free desktop release; 100% offline-first; no account, cloud lock-in, or subscription required |
+| **Installer File** | `Raff Maktaba_1.0.0_x64-setup.exe` (`13.19 MiB` / `13.2 MiB`) |
+| **Installer SHA-256** | `818EC98DB02FAFCB47ED3D677671D1516C2CCA5CBC0E7D248BD9F146A68D00DB` |
+| **English Showcase** | `https://mohamedredaaa.github.io/raff-maktaba/` |
+| **Arabic Showcase** | `https://mohamedredaaa.github.io/raff-maktaba/ar/` |
+| **Official Download** | `https://github.com/Mohamedredaaa/raff-maktaba/releases/latest` |
+| **Public Releases Repo** | `https://github.com/Mohamedredaaa/raff-maktaba` |
+
+---
+
+## 2. Core Problem Solved
+
+Technical readers, researchers, and bilingual Arabic/English learners who accumulate 1,000+ PDFs and EPUBs typically struggle with:
+1. Messy nested folders, duplicate files, and fragile renaming tools that risk losing files.
+2. Slow Electron-based readers that load whole 50+ MB PDFs into RAM and struggle with Arabic RTL typography.
+3. Clunky copy-paste translation workflows that break technical PDF paragraphs and require paid cloud subscriptions.
+4. Passive folders of books with no map of how books connect by prerequisites, series, or learning progression.
+
+**RAFF / Maktaba** unifies all four workflows inside a single **13.2 MiB native Tauri v2 + Rust** Windows desktop application backed by **SQLite WAL + FTS5**.
+
+---
+
+## 3. Feature Breakdown
+
+### 3.1 Non-Destructive Disk Organizer & Deep Search
+- **Parallel Rust Scanner (`rayon`):** Computes SHA-256 hashes and extracts PDF (`lopdf`) / EPUB (`zip`) metadata across 1,000+ files without blocking the UI.
+- **Read-Only Dry-Run Organizer:** Previews every planned folder move and standardized filename before touching the filesystem.
+- **Safety Guarantees:** SHA-256 duplicate cleanup sends duplicates to the Windows Recycle Bin; Privacy Shield automatically excludes personal folders and short non-book documents; an atomic undo journal reverses applied operations in one click.
+- **SQLite WAL + FTS5 Search:** Forgiving fuzzy search and deep full-text concordance with Arabic tashkeel (diacritics) and letter normalization (alef/yaa/taa marbuta).
+
+### 3.2 Distraction-Free PDF/EPUB Reader & 50/50 Parallel Translation
+- **Instant Large-PDF Loading:** Streams 50+ MB PDFs via Tauri scoped `asset://` HTTP Range transport with zero whole-file copy.
+- **50/50 Parallel Translation Pane:** Reflows broken PDF line wraps, shields technical terms, renders aligned `Original ↔ Translation` rows, and persists page translations in SQLite (`page_translations`) with content-hash invalidation.
+- **4 Reading Surfaces:** Parchment, Crisp White, Sepia, and Night modes, plus native Table of Contents navigation and clickable PDF hyperlinks.
+- **FSRS v5 Vocabulary Studio:** Spaced-repetition flashcards integrated directly with the reader — active Learning words receive subtle dotted underlines inside book pages while reading.
+- **Portable Study Export:** 1-click export to Obsidian Markdown (`.md`), burned-in annotated PDFs, and Anki decks (`.tsv`).
+
+### 3.3 Hybrid Offline & Cloud AI Gateway (Zero Installer Bloat)
+- **External On-Demand `llama-server`:** The installer contains `0 MB` of AI model weights. Users can optionally install `llama-server` (Vulkan GPU or CPU) and open-weight GGUF translation models (`Tencent Hy-MT3 1.8B/7B`, `Google TranslateGemma 4B`, `Qwen 3.5`) into `%LOCALAPPDATA%` via the built-in Models Explorer (including live Hugging Face GGUF search and local `.gguf` import). The server launches on demand and auto-stops after a configurable idle window to free RAM.
+- **Optional Cloud Providers:** Gemini 4, OpenRouter, and local Ollama support. Cloud API keys are stored encrypted in **Windows Credential Manager** via Rust's `keyring` crate — never saved in plaintext inside SQLite.
+
+### 3.4 Connected Knowledge: 60 FPS Graph, `roadmap.sh` Trees & Series Tracker
+- **Obsidian-Style 60 FPS Knowledge Graph:** Custom HTML5 Canvas physics engine with spatial hashing, interactive node dragging, zoom-based label culling, directional prerequisite arrows, collapsible Display/Forces/Color Groups panel, and double-click Local Graph (1–3 hop neighborhood).
+- **Interactive `roadmap.sh` Learning Trees:** Organizes owned books into branching Foundations → Practice → Mastery milestones with live reader progress sync.
+- **Hardcover Series Tracker & Academic Enrichment:** Integrates Hardcover GraphQL API, Google Books, and OpenAlex scientific concepts to map ordered series (`#1, #2, #3...`), show owned vs. missing books, and generate 1-click APA, MLA, IEEE, and BibTeX citations.
+- **Legal Open Books & OPDS 1.2 Explorer:** Searches and imports legal open-access works from DOAB/OAPEN, Project Gutenberg, Standard Ebooks, or self-hosted Calibre-Web / Kavita OPDS 1.2 servers with SSRF validation, HTTPS/localhost enforcement, PDF/EPUB magic-byte checks, and SHA-256 deduplication.
+
+### 3.5 Bilingual Craft & Accessibility
+- **True Bidirectional Mirroring:** Built from the ground up with CSS Logical Properties (`inline-start`, `inline-end`) for Arabic RTL and English LTR, zero Arabic letter-spacing distortion, and Western ASCII numerals (`0-9`).
+- **4 Design Systems + WCAG AAA High Contrast:** Fluent 2 Dark, Readwise Warm Paper Light, IBM Carbon v11, and GitHub Primer, plus a dedicated WCAG AAA High Contrast toggle.
+
+---
+
+## 4. Comparison With Related Tools
+
+| Capability | RAFF / Maktaba (`رَفّ`) | Calibre | Zotero |
+|---|---|---|---|
+| **Native Footprint** | 13.2 MiB (Tauri v2 + Rust) | ~200+ MiB (Python/Qt) | ~180+ MiB (Firefox/XUL) |
+| **Arabic RTL & Bilingual Craft** | Native structural RTL/LTR + Arabic FTS5 normalization | Partial | Partial |
+| **50/50 Parallel Offline AI Translation** | Built-in (`llama-server` GGUF + SQLite cache) | Requires plugins | Requires plugins |
+| **60 FPS Knowledge Graph + Roadmap Trees** | Built-in Canvas Graph + `roadmap.sh` trees | No | No |
+| **FSRS v5 Reader Vocabulary Studio** | Built-in inline underlines + flashcards | No | No |
+| **Interoperability** | Imports Calibre libraries, OPDS 1.2, Obsidian `.md`, Anki `.tsv`, BibTeX | Industry standard e-book converter | Industry standard academic citation manager |
+
+---
+
+## 5. Frequently Asked Questions (English & Arabic)
+
+- **Q: Is RAFF / Maktaba free and offline?**
+  A: Yes. The Windows release is free, runs 100% offline with local SQLite FTS5 and optional external `llama-server` GGUF models, and requires no cloud subscription.
+- **Q: Can it organize large folders safely?**
+  A: Yes. Every file operation previews in read-only Dry-Run mode first, duplicate deletion uses the Windows Recycle Bin, and an atomic undo journal reverses changes in one click.
+- **س: ما هو تطبيق رَفّ / مكتبة؟**
+  ج: تطبيق سطح مكتب أصلي لنظام ويندوز بحجم 13.2 MiB مبني بـ Tauri v2 وRust وReact 19 وSQLite FTS5 لتنظيم وقراءة وترجمة أكثر من 1,000 كتاب PDF وEPUB أوفلاين بالكامل، مع ترجمة متوازية 50/50 وخريطة معرفة 60 FPS وشجرة مسارات تعلم وقاموس FSRS v5.
+- **س: أين يمكن تحميل النسخة الرسمية لتطبيق رَفّ؟**
+  ج: عبر صفحة الإصدارات الرسمية `https://github.com/Mohamedredaaa/raff-maktaba/releases/latest` أو الموقع التعريفي `https://mohamedredaaa.github.io/raff-maktaba/ar/`.

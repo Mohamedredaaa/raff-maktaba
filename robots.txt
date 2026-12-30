@@ -1,0 +1,38 @@
+# Robots policy for RAFF / Maktaba (رَفّ) Showcase Website
+# Explicitly welcomes traditional search engines and AI / Generative Search crawlers.
+
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://mohamedredaaa.github.io/raff-maktaba/sitemap.xml
+# AI / LLM Context Index: https://mohamedredaaa.github.io/raff-maktaba/llms.txt

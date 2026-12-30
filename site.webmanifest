@@ -1,0 +1,17 @@
+{
+  "name": "RAFF / Maktaba (رَفّ)",
+  "short_name": "رَفّ · RAFF",
+  "description": "Offline-first bilingual Windows smart library organizer, 50/50 parallel AI PDF/EPUB reader, 60 FPS Obsidian-style knowledge graph, and FSRS v5 vocabulary studio.",
+  "start_url": "/raff-maktaba/",
+  "scope": "/raff-maktaba/",
+  "display": "standalone",
+  "background_color": "#040609",
+  "theme_color": "#040609",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

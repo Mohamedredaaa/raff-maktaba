@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://mohamedredaaa.github.io/raff-maktaba/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamedredaaa.github.io/raff-maktaba/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamedredaaa.github.io/raff-maktaba/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamedredaaa.github.io/raff-maktaba/" />
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp</image:loc>
+      <image:title>RAFF / Maktaba — Home Reading Sanctuary (Fluent 2 Dark Mode)</image:title>
+      <image:caption>Offline-first bilingual library organizer with forgiving fuzzy search, Continue Reading focus card, and Favorite Books shelf.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/02-home-english-light.webp</image:loc>
+      <image:title>RAFF / Maktaba — English LTR Readwise Warm Paper Light Mode</image:title>
+      <image:caption>Native English LTR and Arabic RTL mirroring across 4 design systems plus WCAG AAA High Contrast.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/03-knowledge-graph-obsidian.webp</image:loc>
+      <image:title>RAFF / Maktaba — 60 FPS Obsidian-Style Interactive Knowledge Graph</image:title>
+      <image:caption>Canvas force physics engine with Global and Local Graph (1–3 hops), prerequisite arrows, and OpenAlex concepts.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/04-reader-parallel-translation.webp</image:loc>
+      <image:title>RAFF / Maktaba — 50/50 Parallel Line-by-Line AI Book Reader</image:title>
+      <image:caption>Side-by-side Original and Arabic/English translations persisted in SQLite with FSRS v5 inline vocabulary underlines.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/05-roadmap-learning-paths.webp</image:loc>
+      <image:title>RAFF / Maktaba — roadmap.sh Style Career Learning Trees</image:title>
+      <image:caption>Interactive Foundations, Practice, and Mastery milestone trees synthesized directly from local PDF and EPUB books.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/06-book-details-series-tracker.webp</image:loc>
+      <image:title>RAFF / Maktaba — Hardcover Series Tracker &amp; Academic Citations</image:title>
+      <image:caption>Tracks owned vs missing series volumes with 1-click APA, MLA, IEEE, and BibTeX citation export.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/07-offline-translation-models.webp</image:loc>
+      <image:title>RAFF / Maktaba — External On-Demand llama-server GGUF Models Explorer</image:title>
+      <image:caption>Downloads llama-server (Vulkan/CPU) and Hy-MT3, TranslateGemma, or Qwen GGUF models outside the app folder.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/08-open-catalog-opds.webp</image:loc>
+      <image:title>RAFF / Maktaba — Legal Open Books &amp; Custom OPDS 1.2 Explorer</image:title>
+      <image:caption>Browse and import legal open-access PDFs and EPUBs from DOAB, OAPEN, Gutenberg, Standard Ebooks, Calibre-Web, and Kavita.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://mohamedredaaa.github.io/raff-maktaba/ar/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mohamedredaaa.github.io/raff-maktaba/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mohamedredaaa.github.io/raff-maktaba/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mohamedredaaa.github.io/raff-maktaba/" />
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/01-hero-home-sanctuary.webp</image:loc>
+      <image:title>رَفّ / مكتبة — الشاشة الرئيسية للقراءة الهادئة</image:title>
+      <image:caption>تطبيق سطح مكتب أوفلاين لتنظيم وقراءة وترجمة أكثر من 1,000 كتاب PDF وEPUB.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mohamedredaaa.github.io/raff-maktaba/screenshots/04-reader-parallel-translation.webp</image:loc>
+      <image:title>رَفّ / مكتبة — القارئ المدمج والترجمة المتوازية 50/50</image:title>
+      <image:caption>قراءة وترجمة سطر بسطر عبر نماذج أوفلاين Hy-MT3 وTranslateGemma مع قاموس FSRS v5.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://mohamedredaaa.github.io/raff-maktaba/llms.txt</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

@@ -4,7 +4,8 @@
 
 **Offline-First Bilingual Smart Library Organizer, PDF/EPUB Reader, 60 FPS Knowledge Graph & Hybrid AI Study Sanctuary for Windows**
 
-[![Live Showcase Website](https://img.shields.io/badge/Live%20Showcase-mohamedredaaa.github.io%2Fraff--maktaba-ffa447?style=for-the-badge&logo=githubpages&logoColor=black)](https://mohamedredaaa.github.io/raff-maktaba/)
+[![Live Showcase Website](https://img.shields.io/badge/Live%20Showcase%20(EN)-mohamedredaaa.github.io%2Fraff--maktaba-ffa447?style=for-the-badge&logo=githubpages&logoColor=black)](https://mohamedredaaa.github.io/raff-maktaba/)
+[![النسخة العربية](https://img.shields.io/badge/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%B1%D9%8E%D9%81%D9%91%20%2F%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9-6ef0bf?style=for-the-badge)](https://mohamedredaaa.github.io/raff-maktaba/ar/)
 [![Download Windows Installer](https://img.shields.io/badge/Download%20Windows%20x64-v1.0.0%20(13.2%20MiB)-479ef5?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Mohamedredaaa/raff-maktaba/releases/latest)
 
 <br />
@@ -21,7 +22,11 @@
 
 **RAFF / Maktaba (`رَفّ / مكتبة`)** is a native Windows desktop application built with **Tauri v2 (Rust) + React 19 + SQLite (WAL + FTS5)** to organize, read, translate, and deeply study large personal PDF & EPUB libraries (1,000+ books) completely offline.
 
-> **Interactive Product Showcase:** Visit **[mohamedredaaa.github.io/raff-maktaba](https://mohamedredaaa.github.io/raff-maktaba/)** to explore every workspace, test live **Arabic RTL ↔ English LTR** mirroring, and switch between the app's **4 Design Systems** and **WCAG AAA High Contrast** mode.
+> **Interactive Product Showcase:** Visit **[mohamedredaaa.github.io/raff-maktaba](https://mohamedredaaa.github.io/raff-maktaba/)** (English) or **[mohamedredaaa.github.io/raff-maktaba/ar/](https://mohamedredaaa.github.io/raff-maktaba/ar/)** (العربية) to explore every workspace, test live **Arabic RTL ↔ English LTR** mirroring, and switch between the app's **4 Design Systems** and **WCAG AAA High Contrast** mode. AI/LLM machine-readable summary: [`llms.txt`](https://mohamedredaaa.github.io/raff-maktaba/llms.txt).
+
+### نبذة سريعة (العربية)
+
+**تطبيق رَفّ / مكتبة (`RAFF / Maktaba`)** هو برنامج سطح مكتب أصلي لنظام ويندوز (64-بت) بحجم **13.2 MiB** فقط، مبني بـ **Tauri v2 وRust وReact 19 وSQLite FTS5** لتنظيم وقراءة وترجمة أكثر من 1,000 كتاب PDF وEPUB أوفلاين بالكامل، مع **ترجمة متوازية 50/50** عبر `llama-server`، و**خريطة معرفة 60 FPS بأسلوب Obsidian**، و**شجرة مسارات تعلم `roadmap.sh`**، و**قاموس تكرار متباعد FSRS v5**.
 
 ---
 
