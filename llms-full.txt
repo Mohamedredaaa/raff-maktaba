@@ -8,7 +8,7 @@
 |---|---|
 | **Official Name** | RAFF / Maktaba (`رَفّ / مكتبة`) |
 | **Category** | Offline-First Desktop Smart Library Organizer, PDF/EPUB AI Reader & Knowledge Sanctuary |
-| **Author** | Mohamed Reda (`https://github.com/Mohamedredaaa`) |
+| **Author** | Mohamed Reda (`https://github.com/Mohamedredaaa` · `https://www.linkedin.com/in/mohamed-amer-2b5754190/` · `moamer.work@gmail.com`) |
 | **Supported OS** | Windows 10 & Windows 11 (64-bit x64, built-in WebView2) |
 | **Current Version** | `1.0.0` (Released December 2026) |
 | **Pricing / Account** | Free desktop release; 100% offline-first; no account, cloud lock-in, or subscription required |

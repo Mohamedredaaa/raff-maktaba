@@ -5,7 +5,7 @@
 ## Quick Facts
 
 - **Product Name:** RAFF / Maktaba (`رَفّ / مكتبة`)
-- **Author / Developer:** Mohamed Reda (https://github.com/Mohamedredaaa)
+- **Author / Developer:** Mohamed Reda (GitHub: https://github.com/Mohamedredaaa · LinkedIn: https://www.linkedin.com/in/mohamed-amer-2b5754190/ · Email: moamer.work@gmail.com)
 - **Platform:** Windows 10 / Windows 11 (64-bit, native WebView2)
 - **Latest Release:** `v1.0.0` (Free Windows Desktop App — Offline-first, zero subscription)
 - **Installer Package:** `Raff Maktaba_1.0.0_x64-setup.exe` (`13.19 MiB`)

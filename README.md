@@ -22,7 +22,7 @@
 
 **RAFF / Maktaba (`رَفّ / مكتبة`)** is a native Windows desktop application built with **Tauri v2 (Rust) + React 19 + SQLite (WAL + FTS5)** to organize, read, translate, and deeply study large personal PDF & EPUB libraries (1,000+ books) completely offline.
 
-> **Interactive Product Showcase:** Visit **[mohamedredaaa.github.io/raff-maktaba](https://mohamedredaaa.github.io/raff-maktaba/)** (English) or **[mohamedredaaa.github.io/raff-maktaba/ar/](https://mohamedredaaa.github.io/raff-maktaba/ar/)** (العربية) to explore every workspace, test live **Arabic RTL ↔ English LTR** mirroring, and switch between the app's **4 Design Systems** and **WCAG AAA High Contrast** mode. AI/LLM machine-readable summary: [`llms.txt`](https://mohamedredaaa.github.io/raff-maktaba/llms.txt).
+> **Interactive Product Showcase:** Visit **[mohamedredaaa.github.io/raff-maktaba](https://mohamedredaaa.github.io/raff-maktaba/)** (English) or **[mohamedredaaa.github.io/raff-maktaba/ar/](https://mohamedredaaa.github.io/raff-maktaba/ar/)** (العربية) to explore every workspace, test live **Arabic RTL ↔ English LTR** mirroring, and switch between the app's **4 Design Systems** and **WCAG AAA High Contrast** mode.
 
 ### نبذة سريعة (العربية)
 
@@ -74,6 +74,15 @@
     </td>
   </tr>
 </table>
+
+---
+
+## Contact
+
+- **GitHub:** [github.com/Mohamedredaaa](https://github.com/Mohamedredaaa)
+- **LinkedIn:** [linkedin.com/in/mohamed-amer-2b5754190](https://www.linkedin.com/in/mohamed-amer-2b5754190/)
+- **WhatsApp:** [+966 54 168 8578](https://wa.me/966541688578)
+- **Work Email:** [moamer.work@gmail.com](mailto:moamer.work@gmail.com)
 
 ---
 
